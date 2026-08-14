@@ -300,6 +300,13 @@ if (!isMobileUI) {
   });
 }
 
+const aboutToggle = document.getElementById("aboutToggle");
+const aboutMenu = document.getElementById("aboutMenu");
+
+aboutToggle.addEventListener("click", () => {
+    aboutMenu.classList.toggle("show");
+});
+
 // --- 7. Interactive Premium Tab Project Filter Router Engine ---
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");

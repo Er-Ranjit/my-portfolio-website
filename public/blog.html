@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Ranjit Portfolio</title>
+    <link rel="stylesheet" href="blog.css">
+    <link rel="shortcut icon" href="./images/logo-rk.png" type="image/x-icon">
+    
+    <!-- Font Awesome Dashboard Icons v6 -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    
+    <!-- Google Premium Fonts Typography -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Navigation Anchor (Portfolio Link) -->
+    <div class="top-action-bar">
+        <a href="index.html" class="back-home-btn">
+            <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
+        </a>
+    </div>
+
+    <!-- Main Dynamic Container -->
+    <main class="container">
+        
+        <!-- 1. Ambient Glow Hero Banner -->
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Blog</h1>
+                <h2>Thoughts, tutorials & ideas on <br><span>Web Development, AI and more.</span></h2>
+                <p>I write about my learning journey, projects, and the technologies I work with.</p>
+                <a href="#explore" class="explore-btn">Explore Articles <i class="fa-solid fa-arrow-right-long"></i></a>
+            </div>
+            <div class="hero-illustration">
+                <div class="glow-bg"></div>
+                <!-- Dynamic High Definition Image Stream Element -->
+                <img src="./images/image copy.png" alt="Premium Developer Interface">
+            </div>
+        </section>
+        <!-- ==========================================
+             HTML PART 2: FILTERS & FEATURED POST
+             ========================================== -->
+
+        <!-- 2. Interactive Search & Pill Shape Segment Filters -->
+        <section class="filter-section" id="explore">
+            <div class="search-box">
+                <input type="text" placeholder="Search articles...">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <div class="categories">
+                <button class="cat-btn active">All</button>
+                <button class="cat-btn">MERN Stack</button>
+                <button class="cat-btn">Agentic AI</button>
+                <button class="cat-btn">React</button>
+                <button class="cat-btn">JavaScript</button>
+                <button class="cat-btn">PHP</button>
+                <button class="cat-btn">Laravel</button>
+                <button class="cat-btn">Career</button>
+                <button class="cat-btn">Tutorials</button>
+            </div>
+        </section>
+
+        <!-- 3. Featured Big Blog Card Showcase -->
+        <section class="featured-section">
+            <div class="featured-card">
+                <div class="featured-img-wrapper">
+                    <span class="feat-badge"><i class="fa-solid fa-star"></i> FEATURED</span>
+                    <img src="./images/image copy 2.png" alt="Artificial Intelligence Blueprint">
+                </div>
+                <div class="featured-content">
+                    <span class="card-category">Agentic AI</span>
+                    <h3>How I Built an AI Portfolio Assistant</h3>
+                    <p>Learn how I integrated Google Gemini API to build an intelligent AI assistant in my portfolio that can answer questions and help visitors in real-time.</p>
+                    <div class="card-meta">
+                        <span><i class="fa-regular fa-clock"></i> 7 min read</span>
+                        <span><i class="fa-regular fa-calendar"></i> 7 Aug 2026</span>
+                        <a href="#" class="read-btn premium-btn">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ==========================================
+             HTML PART 3: GRID MATRICES, NEWSLETTER & FOOTER
+             ========================================== -->
+
+        <!-- 4. Multi-Category 4-Column Responsive Grid -->
+        <section class="blogs-grid">
+            
+            <!-- Card 1: MERN Stack Module -->
+            <article class="grid-card">
+                <div class="card-img"><img src="./images/image copy 3.png" alt="Full Stack Infrastructure Architecture"></div>
+                <div class="card-body">
+                    <span class="card-category mern-color">MERN Stack</span>
+                    <h4>MERN Stack Project Structure Best Practices</h4>
+                    <p>How to modularize controllers, clean routing models, and optimize your MERN backend like a pro developer.</p>
+                    <div class="grid-meta">
+                        <span><i class="fa-regular fa-clock"></i> 6 min read</span>
+                        <span><i class="fa-regular fa-calendar"></i> 5 Aug 2026</span>
+                    </div>
+                    <a href="#" class="read-more-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- Card 2: React Engineering Module -->
+            <article class="grid-card">
+                <div class="card-img"><img src="./images/image copy 4.png" alt="Clean Code Development Scripts"></div>
+                <div class="card-body">
+                    <span class="card-category react-color">React</span>
+                    <h4>10 React Tips to Write Clean & Efficient Code</h4>
+                    <p>Simple design patterns and hooks optimization tactics that dramatically improve render speeds.</p>
+                    <div class="grid-meta">
+                        <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+                        <span><i class="fa-regular fa-calendar"></i> 3 Aug 2026</span>
+                    </div>
+                    <a href="#" class="read-more-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- Card 3: Deep Tech AI Agent Module -->
+            <article class="grid-card">
+                <div class="card-img"><img src="./images/image copy 6.png" alt="Automated Learning Concept Layer"></div>
+                <div class="card-body">
+                    <span class="card-category ai-color">Agentic AI</span>
+                    <h4>What is Agentic AI? (Beginner Friendly)</h4>
+                    <p>Understand autonomous reasoning engines, system chains, memory blocks, and enterprise use cases.</p>
+                    <div class="grid-meta">
+                        <span><i class="fa-regular fa-clock"></i> 8 min read</span>
+                        <span><i class="fa-regular fa-calendar"></i> 1 Aug 2026</span>
+                    </div>
+                    <a href="#" class="read-more-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- Card 4: Full Stack Backend Module -->
+            <article class="grid-card">
+                <div class="card-img"><img src="./images/image copy 5.png" alt="Backend Infrastructure Engineering"></div>
+                <div class="card-body">
+                    <span class="card-category php-color">PHP</span>
+                    <h4>Why I'm Learning PHP & Laravel in 2026</h4>
+                    <p>My technical analytical journey shifting between raw ecosystem models and building enterprise apps with Laravel.</p>
+                    <div class="grid-meta">
+                        <span><i class="fa-regular fa-clock"></i> 4 min read</span>
+                        <span><i class="fa-regular fa-calendar"></i> 28 Jul 2026</span>
+                    </div>
+                    <a href="#" class="read-more-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- 5. Interactive Elegant Pagination Controls -->
+        <div class="pagination">
+            <button class="pag-btn disabled"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="pag-num active">1</button>
+            <button class="pag-num">2</button>
+            <button class="pag-num">3</button>
+            <span class="pag-dots">...</span>
+            <button class="pag-num">8</button>
+            <button class="pag-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <!-- 6. Cyber Glassmorphism Newsletter Injection Component -->
+        <section class="newsletter-box">
+            <div class="news-left">
+                <div class="mail-icon-glow"><i class="fa-regular fa-envelope-open"></i></div>
+                <div>
+                    <h3>Stay Updated</h3>
+                    <p>Get instant automated notifications when I publish raw tech guides.</p>
+                </div>
+            </div>
+            <div class="news-right">
+                <input type="email" placeholder="Enter your developer email address">
+                <button class="subscribe-btn">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 7. Premium Corporate Modular Footer System -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-about">
+                <h3>Ranjit<span>.</span></h3>
+                <p>Full Stack Engineer | AI Developer Hub<br>Architecting advanced product environments and exploring deep learning ecosystems.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h5>Quick Links</h5>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Skills</a>
+                <a href="#">Projects</a>
+                <a href="#">Blog</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-links">
+                <h5>Categories</h5>
+                <a href="#">MERN Stack</a>
+                <a href="#">Agentic AI</a>
+                <a href="#">React</a>
+                <a href="#">JavaScript</a>
+                <a href="#">PHP</a>
+                <a href="#">Laravel</a>
+            </div>
+            <div class="footer-links">
+                <h5>Let's Connect</h5>
+                <p><i class="fa-regular fa-envelope"></i> ranjit.dev@example.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Panipat, Haryana, India</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Ranjit Kumar. All rights reserved.</p>
+            <p>Engineered with <i class="fa-solid fa-heart" style="color: #ef4444;"></i> using Premium Vanilla Stack</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Filtering Script Link -->
+    <script src="blog.js"></script>
+</body>
+</html>

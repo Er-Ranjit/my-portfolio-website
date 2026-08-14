@@ -1,0 +1,699 @@
+/* ==========================================
+   CSS PART 1: BASE STRUCT & HERO ECOSYSTEM
+   ========================================== */
+
+/* 1. Global Optimization Reset & Grid System Variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+:root {
+    --bg-dark: #030712;               /* True Cyber Black Matte */
+    --card-bg: rgba(17, 24, 39, 0.4);       /* Translucent Ambient Glass */
+    --text-primary: #f3f4f6;          /* Hyper Pristine Off-white */
+    --text-muted: #9ca3af;            /* Clean Medium Silver Tone */
+    --text-dim: #6b7280;              /* Micro Graphic Slate Gray */
+    --accent-cyan: #00f2fe;           /* Glow Cyberpunk Cyan */
+    --accent-blue: #4facfe;           /* Premium Indigo Blue */
+    --border-glow: rgba(255, 255, 255, 0.04);
+}
+
+/* 2. Body Layer With Dual Static Gradient Aura Blooms */
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(59, 130, 246, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(139, 92, 246, 0.08) 0%, transparent 40%);
+    background-attachment: fixed;
+    line-height: 1.6;
+}
+
+/* Structural Max Bounds Wrapper */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* 3. Floating Navigation Return System */
+.top-action-bar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px 0 24px;
+}
+
+.back-home-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.back-home-btn:hover {
+    color: var(--accent-cyan);
+}
+
+/* 4. Split Multi-Grid Cyber Hero Block */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 0 80px 0;
+    gap: 40px;
+}
+
+.hero-text h1 {
+    font-size: 56px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom: 10px;
+}
+
+.hero-text h2 {
+    font-size: 32px;
+    color: var(--text-muted);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.hero-text h2 span {
+    background: linear-gradient(to right, var(--accent-cyan), var(--accent-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-text p {
+    color: var(--text-dim);
+    margin-top: 15px;
+    font-size: 16px;
+    max-width: 500px;
+}
+
+/* Linear Gradient Dynamic Action PushButton */
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent-cyan);
+    color: var(--bg-dark);
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    margin-top: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(0, 242, 254, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.explore-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(0, 242, 254, 0.4);
+}
+
+/* Neon-Lit Abstract Laptop Side Frame */
+.hero-illustration {
+    position: relative;
+    width: 450px;
+    height: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.hero-illustration img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    mix-blend-mode: luminosity;
+    opacity: 0.85;
+}
+
+.glow-bg {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(45deg, rgba(0, 242, 254, 0.25), rgba(139, 92, 246, 0.25));
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* 5. Translucent Glassmorphism Search Panel */
+.filter-section {
+    background: var(--card-bg);
+    border: 1px solid var(--border-glow);
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.search-box {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.search-box input {
+    width: 100%;
+    background: rgba(3, 7, 18, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px 20px 16px 50px;
+    border-radius: 12px;
+    color: var(--text-primary);
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.search-box input:focus {
+    border-color: var(--accent-cyan);
+}
+
+.search-box i {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #4b5563;
+}
+
+/* Horizontal Responsive Navigation Filters */
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cat-btn {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cat-btn.active, .cat-btn:hover {
+    background: rgba(0, 242, 254, 0.1);
+    border-color: var(--accent-cyan);
+    color: var(--accent-cyan);
+}
+/* ==========================================
+   CSS PART 2: HERO CARDS & TECH CARD GRID
+   ========================================== */
+
+/* 1. Ultra Premium Featured Big Card Layout */
+.featured-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-glow);
+    border-radius: 20px;
+    display: flex;
+    overflow: hidden;
+    margin-bottom: 50px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    transition: border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.featured-card:hover {
+    border-color: rgba(0, 242, 254, 0.25);
+}
+
+.featured-img-wrapper {
+    width: 45%;
+    position: relative;
+    min-height: 280px;
+}
+
+.featured-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.feat-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: var(--accent-cyan);
+    color: var(--bg-dark);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(0, 242, 254, 0.25);
+}
+
+.featured-content {
+    width: 55%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-category {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #a78bfa; /* High-end purple signature for default AI */
+    margin-bottom: 12px;
+    display: block;
+}
+
+.featured-content h3 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--text-primary);
+    line-height: 1.35;
+    letter-spacing: -0.5px;
+}
+
+.featured-content p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.card-meta {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 13px;
+    color: var(--text-dim);
+    width: 100%;
+}
+
+.premium-btn {
+    margin-left: auto;
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: gap 0.2s linear;
+}
+
+.premium-btn:hover {
+    gap: 10px;
+}
+
+/* 2. 4-Column Balanced Grid Matrix */
+.blogs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-bottom: 50px;
+}
+
+.grid-card {
+    background: rgba(17, 24, 39, 0.25);
+    border: 1px solid var(--border-glow);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.3s ease;
+}
+
+.grid-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(0, 242, 254, 0.2);
+}
+
+.card-img {
+    height: 160px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.grid-card:hover .card-img img {
+    transform: scale(1.04);
+}
+
+.card-body {
+    padding: 24px;
+}
+
+/* Custom Visual Accent Tags Matching Image Colors exactly */
+.mern-color { color: #34d399; }      /* Electric Emerald Green */
+.react-color { color: #38bdf8; }     /* Clean Cyber Sky Blue */
+.ai-color { color: #a78bfa; }        /* Deep Tech Violet Soft */
+.php-color { color: #60a5fa; }       /* Classic Laravel Blue Tint */
+
+.grid-card h4 {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 10px 0;
+    line-height: 1.4;
+    height: 48px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.grid-card p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    height: 40px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.grid-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 11px;
+    color: #4b5563;
+    margin-bottom: 16px;
+}
+
+.read-more-link {
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: gap 0.2s linear;
+}
+
+.read-more-link:hover {
+    gap: 9px;
+}
+/* ==========================================
+   CSS PART 3: PAGINATION, NEWSLETTER & FOOTER
+   ========================================== */
+
+/* 1. Sleek Dashboard Pagination Elements */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.pag-btn, .pag-num {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-muted);
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pag-btn:hover:not(.disabled), .pag-num:hover {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.pag-num.active {
+    background: var(--accent-cyan);
+    color: var(--bg-dark);
+    border-color: var(--accent-cyan);
+    font-weight: 600;
+}
+
+.pag-btn.disabled {
+    opacity: 0.25;
+    cursor: not-allowed;
+}
+
+.pag-dots {
+    color: #4b5563;
+    padding: 0 4px;
+    font-size: 14px;
+}
+
+/* 2. Glassmorphism Newsletter Subscription Banner */
+.newsletter-box {
+    background: linear-gradient(135deg, rgba(17, 24, 39, 0.6) 0%, rgba(3, 7, 18, 0.8) 100%);
+    border: 1px solid var(--border-glow);
+    padding: 32px 40px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 80px 0;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.news-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.mail-icon-glow {
+    font-size: 20px;
+    color: var(--accent-cyan);
+    background: rgba(0, 242, 254, 0.08);
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 0 15px rgba(0, 242, 254, 0.1);
+}
+
+.news-left h3 {
+    font-size: 20px;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.news-left p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.news-right {
+    display: flex;
+    gap: 12px;
+    width: 45%;
+}
+
+.news-right input {
+    flex-grow: 1;
+    background: rgba(3, 7, 18, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 14px 20px;
+    border-radius: 10px;
+    color: var(--text-primary);
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.news-right input:focus {
+    border-color: var(--accent-cyan);
+}
+
+.subscribe-btn {
+    background: var(--accent-cyan);
+    color: var(--bg-dark);
+    font-weight: 600;
+    padding: 0 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    transition: opacity 0.2s ease;
+}
+
+.subscribe-btn:hover {
+    opacity: 0.9;
+}
+
+/* 3. Deep Matrix Corporate Footer System */
+.main-footer {
+    background: #020613;
+    border-top: 1px solid rgba(255, 255, 255, 0.02);
+    padding: 70px 60px 30px 60px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.footer-about h3 {
+    font-size: 24px;
+    color: var(--text-primary);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.footer-about h3 span {
+    color: var(--accent-cyan);
+}
+
+.footer-about p {
+    color: var(--text-dim);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Hover-Activated Social Glow Loops */
+.social-icons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.social-icons a {
+    width: 38px;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-icons a:hover {
+    background: var(--accent-cyan);
+    color: var(--bg-dark);
+    border-color: var(--accent-cyan);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 242, 254, 0.3);
+}
+
+.footer-links h5 {
+    color: var(--text-primary);
+    font-size: 15px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer-links a, .footer-links p {
+    display: block;
+    color: var(--text-dim);
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 12px;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--accent-cyan);
+}
+
+.footer-links p i {
+    margin-right: 8px;
+    color: var(--accent-cyan);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.02);
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    color: #4b5563;
+    font-size: 13px;
+}
+
+/* 4. Adaptive Media Queries Layer (Fluid Responsiveness) */
+@media(max-width: 968px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-illustration {
+        width: 100%;
+        max-width: 420px;
+        height: 260px;
+    }
+    .featured-card {
+        flex-direction: column;
+    }
+    .featured-img-wrapper, .featured-content {
+        width: 100%;
+    }
+    .featured-img-wrapper {
+        height: 220px;
+        min-height: auto;
+    }
+    .newsletter-box {
+        flex-direction: column;
+        gap: 24px;
+        padding: 24px;
+    }
+    .news-right {
+        width: 100%;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 580px) {
+    .hero-text h1 {
+        font-size: 42px;
+    }
+    .hero-text h2 {
+        font-size: 24px;
+    }
+    .filter-section {
+        padding: 20px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .main-footer {
+        padding: 50px 24px 30px 24px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+}

@@ -21,7 +21,7 @@
 
     <link
       rel="shortcut icon"
-      href="/images/ranjitphp.jpeg"
+      href="./images/ranjitphp.jpeg"
       type="image/x-icon"
     />
   </head>
@@ -49,12 +49,18 @@
             </a>
           </li>
 
-          <li>
+           <li class="dropdown">
             <a href="#aboutpage">
               <i class="fa-solid fa-user"></i>
               <span>About</span>
+              <i class="fa-solid fa-chevron-down dropdown-icon"></i>
             </a>
-          </li>
+
+            <ul class="dropdown-menu">
+              <li><a href="#aboutpage">About Me</a></li>
+              <li><a href="./blog.html">Blogs / Vlogs</a></li>
+            </ul>
+        </li>
 
           <li>
             <a href="#skillspage">
@@ -112,10 +118,20 @@
         Home
       </a>
 
-      <a href="#aboutpage">
-        <i class="fa-solid fa-user"></i>
-        About
-      </a>
+      <div class="mobile-dropdown">
+
+  <button class="mobile-dropdown-btn" id="aboutToggle">
+    <i class="fa-solid fa-user"></i>
+    About
+    <i class="fa-solid fa-chevron-down"></i>
+  </button>
+
+  <div class="mobile-dropdown-content" id="aboutMenu">
+    <a href="#aboutpage">About Me</a>
+    <a href="./blog.html">Blogs / Vlogs</a>
+  </div>
+
+</div>
 
       <a href="#skillspage">
         <i class="fa-solid fa-code"></i>
@@ -179,7 +195,7 @@
 
           <div class="hero-buttons">
             <a
-              href="/pdfs/RANJIT_KUMAR_ATS_Resume.pdf"
+              href="./pdfs/Ranjit Ai resume.pdf"
               download="Ranjit_Kumar_CV.pdf"
               class="btn primary"
             >
@@ -223,7 +239,7 @@
             <div class="glow-ring"></div>
             <div class="circle">
               <img
-                src="/images/ranjit.jpeg"
+                src="./images/ranjit.jpeg"
                 alt="Ranjit Kumar"
                 onerror="this.src = 'https://unsplash.com'"
               />
@@ -272,7 +288,7 @@
           <div class="profile-glow-circle"></div>
           <div class="main-profile-pic">
             <img
-              src="/images/ranjit.jpeg"
+              src="./images/ranjit.jpeg"
               alt="Ranjit Kumar"
               onerror="this.src = 'https://unsplash.com'"
             />
@@ -643,7 +659,7 @@
         <!-- PROJECT 1: Traveling Application -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img src="/images/traveling.jpeg" alt="Traveling Application" />
+            <img src="./images/traveling.jpeg" alt="Traveling Application" />
             <div class="project-overlay">
               <a
                 href="https://my-first-pro-eight.vercel.app/#"
@@ -677,7 +693,7 @@
         <!-- PROJECT 2: School Application -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img src="/images/school.jpeg" alt="School Application" />
+            <img src="./images/school.jpeg" alt="School Application" />
             <div class="project-overlay">
               <a
                 href="https://sanskar-vidya-mandir-school-hftz-248uhq640.vercel.app/"
@@ -710,7 +726,7 @@
         <!-- PROJECT 3: Fitness Tracking -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img src="/images/fitness.jpeg" alt="Fitness Tracking" />
+            <img src="./images/fitness.jpeg" alt="Fitness Tracking" />
             <div class="project-overlay">
               <a
                 href="https://fitness-tracking-web-sigma.vercel.app/dashboard"
@@ -743,7 +759,7 @@
         <!-- PROJECT 4: Interactive Demo Website -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img src="/images/demo-website.png" alt="Create Demo Website" />
+            <img src="./images/demo-website.png" alt="Create Demo Website" />
             <div class="project-overlay">
               <a
                 href="https://interactive-demo-website.vercel.app/"
@@ -778,7 +794,7 @@
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
             <img
-              src="/images/smart.png"
+              src="./images/smart.png"
               alt="Smart Enterprise Inventory System"
             />
             <div class="project-overlay">
@@ -816,7 +832,7 @@
         <div class="project-card" data-category="fullstack">
           <div class="project-image-box">
             <img
-              src="/images/cunstruction.jpeg"
+              src="./images/cunstruction.jpeg"
               alt="Online Construction Material Booking System"
             />
             <div class="project-overlay">
@@ -853,7 +869,7 @@
         <div class="project-card" data-category="fullstack">
           <div class="project-image-box">
             <img
-              src="/images//coomig-website.jpeg"
+              src="./images//coomig-website.jpeg"
               alt="E-Commerce Laravel Application"
               onerror="this.src = 'https://unsplash.com'"
             />

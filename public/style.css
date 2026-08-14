@@ -158,6 +158,45 @@ html,body {
   box-shadow: 0 12px 25px rgba(124, 58, 237, 0.35);
 }
 
+.dropdown{
+    position: relative;
+    list-style: none;
+}
+
+.dropdown-menu{
+    position: absolute;
+    top: 55px;
+    left: 0;
+    min-width: 220px;
+    background: #111827;
+    border-radius: 12px;
+    padding: 10px 0;
+    display: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,.3);
+    z-index: 999;
+}
+
+.dropdown-menu li{
+    list-style: none;
+}
+
+.dropdown-menu li a{
+    display: block;
+    color: #fff;
+    padding: 12px 20px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.dropdown-menu li a:hover{
+    background: #6C63FF;
+    color: white;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
 /* ==========================================
                 RIGHT SIDE
 ========================================== */
@@ -304,7 +343,43 @@ html,body {
   justify-content: center;
   margin-top: 6px;
 }
+.mobile-dropdown{
+    width:100%;
+}
 
+.mobile-dropdown-btn{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:none;
+    border:none;
+    color:white;
+    font-size:18px;
+    padding:15px 20px;
+    cursor:pointer;
+}
+
+.mobile-dropdown-content{
+    display:none;
+    background:black;
+}
+
+.mobile-dropdown-content a{
+    display:block;
+    padding:12px 40px;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.mobile-dropdown-content a:hover{
+    background:white;
+}
+
+.mobile-dropdown-content.show{
+    display:block;
+}
 /* ==================================================
       RESPONSIVE BREAKPOINTS (MEDIA QUERIES)
 ================================================== */
