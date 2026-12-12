@@ -35,6 +35,7 @@ function limitChatRequests(req, res, next) {
 }
 
 router.post("/", limitChatRequests, async (req, res) => {
+  const startedAt = Date.now();
   try {
     const message = typeof req.body?.message === "string" ? req.body.message.trim() : "";
     if (!message) {
@@ -56,15 +57,24 @@ router.post("/", limitChatRequests, async (req, res) => {
     return res.json({ success: true, reply });
   } catch (error) {
     const status = Number(error.status || error.statusCode);
-    const code = typeof error.code === "string" ? error.code.slice(0, 40) : "";
-    console.error("Portfolio assistant request failed:", error.name || "Error", Number.isFinite(status) ? status : "", code);
+    const rawCode = typeof error.code === "string" ? error.code : "";
+    const code = /^[A-Z0-9_-]{1,40}$/i.test(rawCode) ? rawCode : "";
+    const timedOut = error.code === "GEMINI_REQUEST_TIMEOUT"
+      || ["TimeoutError", "AbortError", "RequestTimeoutError"].includes(error.name);
+    console.error(
+      "Portfolio assistant request failed:",
+      error.name || "Error",
+      Number.isFinite(status) ? status : "",
+      code,
+      `durationMs=${Date.now() - startedAt}`,
+    );
     if (error.code === "GEMINI_API_KEY_MISSING") {
       return res.status(503).json({ success: false, message: "The assistant is not configured on the server. Please try again later." });
     }
     if (error.code === "GEMINI_EMPTY_RESPONSE") {
       return res.status(502).json({ success: false, message: "The assistant returned an empty response. Please try again." });
     }
-    if (error.name === "TimeoutError" || error.name === "AbortError") {
+    if (timedOut) {
       return res.status(504).json({ success: false, message: "The assistant took too long to respond. Please try again." });
     }
     return res.status(503).json({ success: false, message: "The assistant is temporarily unavailable. Please try again." });

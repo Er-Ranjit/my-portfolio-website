@@ -15,6 +15,12 @@ geminiMock.exports = async (message, history) => {
     error.name = "TimeoutError";
     throw error;
   }
+  if (message === "simulate bounded Gemini timeout") {
+    const error = new Error("Gemini request exceeded its bounded deadline.");
+    error.name = "TimeoutError";
+    error.code = "GEMINI_REQUEST_TIMEOUT";
+    throw error;
+  }
   if (message === "simulate failure") {
     const error = new Error("upstream failure");
     error.status = 429;
@@ -94,6 +100,10 @@ test("the Express app returns useful status codes for timeout and provider failu
   const timeoutResponse = await postChat({ message: "simulate timeout" });
   assert.equal(timeoutResponse.status, 504);
   assert.match((await timeoutResponse.json()).message, /too long/i);
+
+  const boundedTimeoutResponse = await postChat({ message: "simulate bounded Gemini timeout" });
+  assert.equal(boundedTimeoutResponse.status, 504);
+  assert.match((await boundedTimeoutResponse.json()).message, /too long/i);
 
   const failureResponse = await postChat({ message: "simulate failure" });
   assert.equal(failureResponse.status, 503);
