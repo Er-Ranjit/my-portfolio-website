@@ -39,6 +39,17 @@ geminiMock.exports = async (message, history) => {
   }
   return `Mock reply: ${message}`;
 };
+geminiMock.exports.stream = async function* (message, history) {
+  chatCalls.push({ message, history });
+  yield "Mock ";
+  yield "stream reply";
+  return {
+    model: "mock-model",
+    providerMs: 1,
+    firstTokenMs: 1,
+    usageMetadata: { promptTokenCount: 12, responseTokenCount: 4, totalTokenCount: 16 },
+  };
+};
 require.cache[geminiPath] = geminiMock;
 
 const app = require("../server");
@@ -73,7 +84,6 @@ test("the Express app accepts same-origin chat and forwards sanitized context", 
       { role: "assistant", text: "previous answer" },
     ],
   });
-
   assert.equal(response.status, 200);
   assert.deepEqual(await response.json(), { success: true, reply: "Mock reply: hello" });
   assert.deepEqual(chatCalls, [{
@@ -85,6 +95,26 @@ test("the Express app accepts same-origin chat and forwards sanitized context", 
   }]);
   assert.match(response.headers.get("content-security-policy"), /connect-src 'self'/);
   assert.equal(response.headers.get("x-powered-by"), null);
+});
+
+test("the Express app streams response text and retains request history", async () => {
+  chatCalls.length = 0;
+  const response = await postChat({
+    message: "hello",
+    history: [{ role: "user", text: "previous question" }],
+  }, { accept: "text/event-stream" });
+
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get("content-type"), /text\/event-stream/);
+  const body = await response.text();
+  assert.match(body, /event: start/);
+  assert.match(body, /event: delta\ndata: \{"text":"Mock "\}/);
+  assert.match(body, /event: delta\ndata: \{"text":"stream reply"\}/);
+  assert.match(body, /event: done/);
+  assert.deepEqual(chatCalls, [{
+    message: "hello",
+    history: [{ role: "user", text: "previous question" }],
+  }]);
 });
 
 test("the Express app rejects cross-origin chat before invoking Gemini", async () => {

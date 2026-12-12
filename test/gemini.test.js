@@ -17,14 +17,23 @@ class MockGoogleGenAI {
   constructor(options) {
     this.options = options;
     this.models = {
-      async generateContent(request) {
+      async generateContentStream(request) {
         requests.push(request);
         if (nextSdkError) {
           const error = nextSdkError;
           nextSdkError = null;
           throw error;
         }
-        return { text: "Mock Gemini response" };
+        return (async function* () {
+          yield { text: "Mock Gemini response" };
+          yield {
+            usageMetadata: {
+              promptTokenCount: 100,
+              responseTokenCount: 4,
+              totalTokenCount: 104,
+            },
+          };
+        }());
       },
     };
     sdkInstances.push(this);
@@ -63,6 +72,7 @@ test("Gemini uses the configured trimmed model, one attempt, and a deadline belo
   assert.equal(sdkInstances[0].options.httpOptions.timeout, 50_000);
   assert.deepEqual(sdkInstances[0].options.httpOptions.retryOptions, { attempts: 1 });
   assert.equal(requests[0].model, "gemini-2.5-flash");
+  assert.equal(requests[0].config.thinkingConfig.thinkingLevel, "minimal");
   assert.ok(requests[0].config.abortSignal instanceof AbortSignal);
   assert.equal(requests[0].config.abortSignal.aborted, false);
   assert.ok(sdkInstances[0].options.httpOptions.timeout < vercelConfig.functions["api/index.js"].maxDuration * 1000);
@@ -73,7 +83,7 @@ test("Gemini defaults an empty model setting and maps SDK aborts to a safe timeo
   process.env.GEMINI_MODEL = "  ";
   requests.length = 0;
   assert.equal(await chat("Use the default model"), "Mock Gemini response");
-  assert.equal(requests[0].model, "gemini-flash-latest");
+  assert.equal(requests[0].model, "gemini-3.5-flash-lite");
 
   const sdkError = new Error("provider internals must not be shown");
   sdkError.name = "AbortError";

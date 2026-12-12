@@ -228,6 +228,59 @@ function setComposerState(isLoading) {
   deleteChatButton.disabled = conversation.length === 0;
 }
 
+async function consumeAssistantStream(response, onText) {
+  if (!response.body) throw new Error("The assistant stream is unavailable. Please try again.");
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  let completed = false;
+
+  function dispatchFrame(frame) {
+    let eventName = "message";
+    const dataLines = [];
+    frame.split("\n").forEach((line) => {
+      if (line.startsWith("event:")) eventName = line.slice(6).trim();
+      else if (line.startsWith("data:")) dataLines.push(line.slice(5).trimStart());
+    });
+    if (!dataLines.length) return;
+
+    let data;
+    try {
+      data = JSON.parse(dataLines.join("\n"));
+    } catch {
+      throw new Error("The assistant stream returned an invalid response.");
+    }
+
+    if (eventName === "delta" && typeof data.text === "string") onText(data.text);
+    if (eventName === "error") {
+      throw new Error(typeof data.message === "string" ? data.message : "The assistant is temporarily unavailable.");
+    }
+    if (eventName === "done") completed = true;
+  }
+
+  try {
+    while (true) {
+      const { value, done } = await reader.read();
+      if (value) buffer += decoder.decode(value, { stream: !done });
+      buffer = buffer.replace(/\r\n/g, "\n");
+      let separator = buffer.indexOf("\n\n");
+      while (separator !== -1) {
+        dispatchFrame(buffer.slice(0, separator));
+        buffer = buffer.slice(separator + 2);
+        separator = buffer.indexOf("\n\n");
+      }
+      if (done) {
+        if (buffer.trim()) dispatchFrame(buffer);
+        break;
+      }
+    }
+  } finally {
+    reader.releaseLock();
+  }
+
+  if (!completed) throw new Error("The assistant stream ended before the response was complete.");
+}
+
 async function sendMessage(suggestedText = null, retry = false) {
   if (sending) return;
   const text = (suggestedText ?? userInput.value).trim();
@@ -252,34 +305,50 @@ async function sendMessage(suggestedText = null, retry = false) {
   const history = historyManager
     ? historyManager.historyForRequest(conversation)
     : conversation.slice(0, -1).slice(-12).map(({ role, text: entry }) => ({ role, text: entry }));
+  let streamedRow = null;
+  let streamedText = "";
 
   try {
     const response = await fetch("/chat", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
       body: JSON.stringify({ message: text, history }),
       signal: activeController.signal,
     });
-    const data = await response.json().catch(() => null);
     if (!response.ok) {
+      const data = await response.json().catch(() => null);
       const fallback = response.status === 404
         ? "The assistant API was not found. Open the portfolio through the Express server, not Live Server."
         : `The assistant server returned HTTP ${response.status}. Please try again.`;
       throw new Error(typeof data?.message === "string" ? data.message : fallback);
     }
-    if (!data?.success || typeof data.reply !== "string" || !data.reply.trim()) {
-      throw new Error(typeof data?.message === "string" ? data.message : "The assistant server returned an invalid response.");
+    if (response.headers.get("content-type")?.includes("text/event-stream")) {
+      await consumeAssistantStream(response, (textChunk) => {
+        if (sequence !== requestSequence) return;
+        if (!streamedRow) streamedRow = appendMessage("assistant", "", { index: conversation.length });
+        streamedText += textChunk;
+        streamedRow.querySelector(".message-content").textContent = streamedText;
+        scrollToLatest();
+      });
+    } else {
+      const data = await response.json().catch(() => null);
+      if (!data?.success || typeof data.reply !== "string" || !data.reply.trim()) {
+        throw new Error(typeof data?.message === "string" ? data.message : "The assistant server returned an invalid response.");
+      }
+      streamedText = data.reply;
     }
 
     if (sequence !== requestSequence) return;
+    if (!streamedText.trim()) throw new Error("The assistant returned an empty response.");
     removeTyping();
-    conversation.push({ role: "assistant", text: data.reply });
-    appendMessage("assistant", data.reply, { index: conversation.length - 1 });
+    conversation.push({ role: "assistant", text: streamedText });
+    if (!streamedRow) appendMessage("assistant", streamedText, { index: conversation.length - 1 });
     persistActiveConversation();
   } catch (error) {
     if (sequence !== requestSequence) return;
     removeTyping();
     if (error.name === "AbortError") return;
+    streamedRow?.remove();
     const message = error.message === "Failed to fetch"
       ? "I could not reach the assistant service. Check your connection and try again."
       : error.message || "The assistant is temporarily unavailable. Please try again.";

@@ -16,8 +16,10 @@ test("Vercel rewrites backend and dynamic SEO routes while leaving static assets
     "/", "/index.html", "/contact", "/chat", "/api/:path*",
     "/blog/:slug", "/sitemap.xml", "/robots.txt",
   ]) {
-    assert.equal(rewrites.get(route), "/api/index", `${route} should reach the Express function`);
+    const expectedDestination = route === "/chat" ? "/api/chat" : "/api/index";
+    assert.equal(rewrites.get(route), expectedDestination, `${route} should reach the Express function`);
   }
+  assert.equal(config.functions["api/chat.js"].maxDuration, 60);
   assert.equal(
   config.functions["api/index.js"].includeFiles,
   "{public,views}/**"
