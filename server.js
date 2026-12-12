@@ -410,7 +410,10 @@ app.use((error, req, res, next) => {
 
 // Start Server
 if (require.main === module) {
-  require("./db");
+  const { initializeDatabase } = require("./db");
+  initializeDatabase().catch((error) => {
+    console.error("MongoDB initialization failed:", error.name || "Error", error.code || "");
+  });
   app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
   });

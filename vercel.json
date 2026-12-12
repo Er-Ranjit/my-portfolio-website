@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "api/index.js": {
+      "includeFiles": [
+        "public/**",
+        "views/**"
+      ],
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    { "source": "/", "destination": "/api/index" },
+    { "source": "/index.html", "destination": "/api/index" },
+    { "source": "/contact", "destination": "/api/index" },
+    { "source": "/chat", "destination": "/api/index" },
+    { "source": "/api/:path*", "destination": "/api/index" },
+    { "source": "/blog/:slug", "destination": "/api/index" },
+    { "source": "/sitemap.xml", "destination": "/api/index" },
+    { "source": "/robots.txt", "destination": "/api/index" }
+  ]
+}
