@@ -4,14 +4,39 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="google-site-verification" content="HhkPkP9LSdW0ZUAfCCmQDxl-zihrjC3ongjkfcAAAZA" />
-    <title>Developer Ranjit Portfolio</title>
+    <title>Ranjit Kumar | Full Stack Developer | ARL.Solution</title>
+    <meta name="description" content="Explore the portfolio of Ranjit Kumar, a Full Stack Developer working with modern web technologies, APIs, databases and AI integrations. View selected projects, experience and contact details." />
+    <meta name="theme-color" content="#FAF9F6" />
+    <link rel="preload" as="image" href="./images/image%20copy%209.webp" type="image/webp" fetchpriority="high" />
+    <link rel="canonical" data-seo-url href="{{CANONICAL_URL}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ARL.Solution" />
+    <meta property="og:title" content="Ranjit Kumar | Full Stack Developer | ARL.Solution" />
+    <meta property="og:description" content="Explore Ranjit Kumar's Full Stack Developer portfolio, selected projects, technical expertise and professional experience." />
+    <meta property="og:url" data-seo-url content="{{CANONICAL_URL}}" />
+    <meta property="og:image" data-seo-url content="{{SITE_ORIGIN}}/images/image%20copy%209.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ranjit Kumar | Full Stack Developer | ARL.Solution" />
+    <meta name="twitter:description" content="Explore Ranjit Kumar's Full Stack Developer portfolio, selected projects, technical expertise and professional experience." />
+    <meta name="twitter:image" data-seo-url content="{{SITE_ORIGIN}}/images/image%20copy%209.webp" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ranjit Kumar",
+        "jobTitle": "Full Stack Developer",
+        "worksFor": { "@type": "Organization", "name": "VQ Codes Software Solutions Private Limited" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "APIIT SD India" },
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "PHP", "Laravel", "MongoDB", "MySQL", "WordPress"],
+        "sameAs": ["https://github.com/Er-Ranjit", "https://www.linkedin.com/in/ranjit-kumar-5072b033b"]
+      }
+    </script>
     <link rel="stylesheet" href="style.css" />
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <!-- AOS CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
 
     <!-- Font Awesome -->
     <link
@@ -20,656 +45,419 @@
     />
 
     <link
-      rel="shortcut icon"
-      href="./images/ranjitphp.jpeg"
-      type="image/x-icon"
+      rel="icon"
+      href="./images/arl-favicon.png"
+      type="image/png"
+      sizes="64x64"
     />
   </head>
   <body>
 
     <!--========PREMIUM NAVBAR=======-->
 
-    <header class="header">
-      <!-- Logo -->
-      <a href="#homepage" class="logo">
-        <div class="logo-icon">RK</div>
-
-        <div class="logo-content">
-          <h2>Ranjit Kumar</h2>
-        </div>
+    <header class="rk-header" id="site-header">
+      <a class="rk-brand" href="#homepage" aria-label="ARL.Solution home">
+        <img src="./images/arl-solution-transparent.png" alt="ARL.Solution, Web Development and AI Solutions" width="1386" height="339" />
       </a>
 
-      <!-- Desktop Navigation -->
-      <nav class="navbar">
-        <ul class="nav-links">
-          <li>
-            <a href="#homepage" class="active">
-              <i class="fa-solid fa-house"></i>
-              <span>Home</span>
+      <nav class="rk-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a class="rk-nav-link is-active" href="#homepage" data-section="homepage" aria-current="page">
+          <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9M9 21v-7h6v7"/></svg><span>Home</span>
+        </a>
+        <div class="rk-dropdown">
+          <button class="rk-nav-link rk-dropdown-toggle" type="button" aria-expanded="false" aria-controls="about-dropdown" data-section="aboutpage">
+            <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg><span>About</span>
+            <svg class="rk-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </button>
+          <div class="rk-dropdown-menu" id="about-dropdown">
+            <a href="#aboutpage" data-section="aboutpage">
+              <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg><span>About Me</span>
             </a>
-          </li>
-
-           <li class="dropdown">
-            <a href="#aboutpage">
-              <i class="fa-solid fa-user"></i>
-              <span>About</span>
-              <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+            <a href="./blog.html">
+              <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8M8 11h7"/></svg><span>Blog</span>
             </a>
-
-            <ul class="dropdown-menu">
-              <li><a href="#aboutpage">About Me</a></li>
-              <li><a href="./blog.html">Blogs / Vlogs</a></li>
-            </ul>
-        </li>
-
-          <li>
-            <a href="#skillspage">
-              <i class="fa-solid fa-code"></i>
-              <span>Skills</span>
-            </a>
-          </li>
-
-          <li>
-            <a href="#projectspage">
-              <i class="fa-solid fa-laptop-code"></i>
-              <span>Projects</span>
-            </a>
-          </li>
-
-          <li>
-            <a href="#experiencepage">
-              <i class="fa-solid fa-briefcase"></i>
-              <span>Experience</span>
-            </a>
-          </li>
-
-          <li>
-            <a href="#contactpage">
-              <i class="fa-solid fa-envelope"></i>
-              <span>Contact</span>
-            </a>
-          </li>
-        </ul>
+          </div>
+        </div>
+        <a class="rk-nav-link" href="#skillspage" data-section="skillspage">
+          <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 17-5-5 5-5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>Expertise</span>
+        </a>
+        <a class="rk-nav-link" href="#experiencepage" data-section="experiencepage">
+          <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg><span>Experience</span>
+        </a>
+        <a class="rk-nav-link" href="#projectspage" data-section="projectspage">
+          <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span>Projects</span>
+        </a>
       </nav>
-      <!-- Desktop AI Button -->
-      <a href="/agentiai.html" class="ai-btn desktop-ai">
-        <i class="fa-solid fa-robot"></i>
 
-        <span>My AI Assistant</span>
+      <a class="rk-ai-agent" href="/agentiai.html">
+        <svg class="rk-icon rk-ai-sparkle" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 14 1.2 2.8L23 18l-2.8 1.2L19 22l-1.2-2.8L15 18l2.8-1.2L19 14Z"/></svg>
+        <span>AI Agent</span>
       </a>
-      <!-- Right Side -->
-      <div class="nav-right">
-        <!-- Mobile Menu Button -->
-        <div class="menu-toggle" id="mobile-menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-      </div>
+      <button class="rk-menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="mobile-navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </header>
 
-    <!--==========================
-      MOBILE MENU
-===========================-->
-
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="#homepage">
-        <i class="fa-solid fa-house"></i>
-        Home
+    <nav class="rk-mobile-nav" id="mobile-navigation" aria-label="Mobile navigation" aria-hidden="true" inert>
+      <a class="rk-mobile-link" href="#homepage" data-section="homepage">
+        <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9M9 21v-7h6v7"/></svg><span>Home</span>
       </a>
-
-      <div class="mobile-dropdown">
-
-  <button class="mobile-dropdown-btn" id="aboutToggle">
-    <i class="fa-solid fa-user"></i>
-    About
-    <i class="fa-solid fa-chevron-down"></i>
-  </button>
-
-  <div class="mobile-dropdown-content" id="aboutMenu">
-    <a href="#aboutpage">About Me</a>
-    <a href="./blog.html">Blogs / Vlogs</a>
-  </div>
-
-</div>
-
-      <a href="#skillspage">
-        <i class="fa-solid fa-code"></i>
-        Skills
+      <div class="rk-mobile-dropdown">
+        <button class="rk-mobile-link rk-dropdown-toggle" type="button" aria-expanded="false" aria-controls="mobile-about-dropdown" data-section="aboutpage">
+          <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg><span>About</span>
+          <svg class="rk-caret" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+        </button>
+        <div class="rk-mobile-dropdown-menu" id="mobile-about-dropdown">
+          <a href="#aboutpage" data-section="aboutpage"><svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg><span>About Me</span></a>
+          <a href="./blog.html"><svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8M8 11h7"/></svg><span>Blog</span></a>
+        </div>
+      </div>
+      <a class="rk-mobile-link" href="#skillspage" data-section="skillspage">
+        <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 17-5-5 5-5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>Expertise</span>
       </a>
-
-      <a href="#projectspage">
-        <i class="fa-solid fa-laptop-code"></i>
-        Projects
+      <a class="rk-mobile-link" href="#experiencepage" data-section="experiencepage">
+        <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg><span>Experience</span>
       </a>
-
-      <a href="#experiencepage">
-        <i class="fa-solid fa-briefcase"></i>
-        Experience
+      <a class="rk-mobile-link" href="#projectspage" data-section="projectspage">
+        <svg class="rk-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span>Projects</span>
       </a>
-
-      <a href="#contactpage">
-        <i class="fa-solid fa-envelope"></i>
-        Contact
+      <a class="rk-mobile-ai-agent" href="/agentiai.html">
+        <svg class="rk-icon rk-ai-sparkle" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 14 1.2 2.8L23 18l-2.8 1.2L19 22l-1.2-2.8L15 18l2.8-1.2L19 14Z"/></svg><span>AI Agent</span>
       </a>
+    </nav>
 
-      <div class="mobile-divider"></div>
-
-      <a href="/agentiai.html" class="ai-btn mobile-ai">
-        <i class="fa-solid fa-robot"></i>
-
-        <span>My AI Assistant</span>
-      </a>
-    </div>
-
+    <main id="main-content">
     <section class="hero" id="homepage">
-      <!-- Ambient Background Dynamics -->
-      <div class="blob-container">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="hero-atmosphere__grid"></div>
+        <div class="hero-atmosphere__orb hero-atmosphere__orb--one" data-depth="-12"></div>
+        <div class="hero-atmosphere__orb hero-atmosphere__orb--two" data-depth="8"></div>
+        <div class="hero-pointer-light" id="heroPointerLight"></div>
+        <svg class="hero-ornament hero-ornament--left" data-depth="5" viewBox="0 0 300 260" fill="none">
+          <path d="M4 230 120 110 188 178 294 16" />
+          <path d="M0 256h104M212 0h88" />
+          <circle cx="120" cy="110" r="4" />
+          <circle cx="188" cy="178" r="3" />
+        </svg>
+        <svg class="hero-ornament hero-ornament--right" data-depth="-7" viewBox="0 0 300 260" fill="none">
+          <path d="M4 230 120 110 188 178 294 16" />
+          <path d="M0 256h104M212 0h88" />
+          <circle cx="120" cy="110" r="4" />
+          <circle cx="188" cy="178" r="3" />
+        </svg>
+        <span class="hero-particle hero-particle--one"></span>
+        <span class="hero-particle hero-particle--two"></span>
+        <span class="hero-particle hero-particle--three"></span>
       </div>
 
-      <div id="particles-js"></div>
-      <canvas id="cyber-matrix-canvas"></canvas>
+      <div class="hero-container site-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow"><span></span> FULL STACK DEVELOPER <i>&middot;</i> MOHALI, PUNJAB, INDIA</p>
+          <p class="hero-greeting">Hi, I'm <span aria-hidden="true">👋</span></p>
 
-      <div class="hero-container">
-        <div class="hero-content" data-aos="fade-right">
-          <!-- Modernized Tech Matte Badge -->
-          <div class="status-badge">
-            <span class="pulse-dot"></span>
-            <span class="badge-text"
-              >Available for Freelance & Full-time Roles</span
-            >
-          </div>
-
-          <p class="hello">👋 Hello, I'm</p>
-          <h1 class="main-title">
-            Ranjit <span class="gradient-text">Kumar</span>
+          <h1 class="hero-title" aria-label="Ranjit Kumar">
+            <span class="hero-title__mask"><span class="hero-title__line">Ranjit</span></span>
+            <span class="hero-title__mask"><span class="hero-title__line hero-title__line--accent">Kumar<span class="hero-title__period">.</span></span></span>
           </h1>
-          <h2 class="sub-title">I am a <span id="typing-text"></span></h2>
 
-          <p class="description">
-            I build responsive, high-performance and scalable web applications
-            that deliver real-world solutions.
+          <p class="hero-role" aria-label="Developer specialties">
+            <span class="hero-role__prefix">I work across</span>
+            <span class="hero-role__viewport"><span class="hero-role__value" id="heroRole">Full Stack Development</span></span>
           </p>
 
-          <div class="hero-buttons">
-            <a
-              href="./pdfs/Ranjit Ai resume.pdf"
-              download="Ranjit_Kumar_CV.pdf"
-              class="btn primary"
-            >
-              <span>Download CV</span>
-              <i class="fas fa-download"></i>
-            </a>
-            <a href="#contactpage" class="btn secondary">
-              <span>Contact Me</span>
-              <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-
-          <div class="tech-stack">
-            <h3 class="stack-title"><i class="fas fa-code"></i> Tech Stack</h3>
-            <div class="skills">
-              <div class="skill-card mongodb">
-                <i class="fas fa-leaf"></i> <span>MongoDB</span>
-              </div>
-              <div class="skill-card express">
-                <i class="fas fa-server"></i> <span>Express</span>
-              </div>
-              <div class="skill-card react">
-                <i class="fab fa-react"></i> <span>React</span>
-              </div>
-              <div class="skill-card node">
-                <i class="fab fa-node-js"></i> <span>Node.js</span>
-              </div>
-              <div class="skill-card php">
-                <i class="fab fa-php"></i> <span>PHP</span>
-              </div>
-              <div class="skill-card mysql">
-                <i class="fas fa-database"></i> <span>MySQL</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Premium Morphing Portrait Frame -->
-        <div class="hero-image" data-aos="zoom-in" data-aos-delay="200">
-          <div class="image-wrapper">
-            <div class="glow-ring"></div>
-            <div class="circle">
-              <img
-                src="./images/ranjit.jpeg"
-                alt="Ranjit Kumar"
-                onerror="this.src = 'https://unsplash.com'"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Stats Grid Layout -->
-      <div class="stats" data-aos="fade-up" data-aos-delay="400">
-        <div class="box">
-          <div class="box-icon"><i class="fas fa-rocket"></i></div>
-          <div class="box-info">
-            <h3 class="stat-number">10+</h3>
-            <p class="stat-label">Projects Completed</p>
-          </div>
-        </div>
-        <div class="box">
-          <div class="box-icon"><i class="fas fa-code"></i></div>
-          <div class="box-info">
-            <h3 class="stat-number">1 Year Experience</h3>
-            <p class="stat-label">Experience</p>
-          </div>
-        </div>
-        <div class="box">
-          <div class="box-icon"><i class="fas fa-user"></i></div>
-          <div class="box-info">
-            <h3 class="stat-number">100%</h3>
-            <p class="stat-label">Satisfaction</p>
-          </div>
-        </div>
-        <div class="box">
-          <div class="box-icon"><i class="far fa-clock"></i></div>
-          <div class="box-info">
-            <h3 class="stat-number">500+</h3>
-            <p class="stat-label">Coding Hours</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="about" id="aboutpage" data-aos="fade-up">
-      <div class="about-container">
-        <!-- Left Side: Profile Image with All 9 Moving Icons -->
-        <div class="about-image-wrapper">
-          <div class="profile-glow-circle"></div>
-          <div class="main-profile-pic">
-            <img
-              src="./images/ranjit.jpeg"
-              alt="Ranjit Kumar"
-              onerror="this.src = 'https://unsplash.com'"
-            />
-          </div>
-
-          <!-- Continuous Moving Orbital Track -->
-          <div class="orbit-container">
-            <div class="orbit-icon icon-1" title="React">
-              <i class="fab fa-react"></i>
-            </div>
-            <div class="orbit-icon icon-2" title="Node.js">
-              <i class="fab fa-node-js"></i>
-            </div>
-            <div class="orbit-icon icon-3" title="JavaScript">
-              <i class="fab fa-js-square"></i>
-            </div>
-            <div class="orbit-icon icon-4" title="MongoDB">
-              <i class="fas fa-leaf"></i>
-            </div>
-            <div class="orbit-icon icon-5" title="HTML5">
-              <i class="fab fa-html5"></i>
-            </div>
-            <div class="orbit-icon icon-6" title="PHP">
-              <i class="fab fa-php"></i>
-            </div>
-            <div class="orbit-icon icon-7" title="Laravel">
-              <i class="fab fa-laravel"></i>
-            </div>
-            <div class="orbit-icon icon-8" title="MySQL">
-              <i class="fas fa-database"></i>
-            </div>
-            <div class="orbit-icon icon-9" title="Agentic AI">
-              <i class="fas fa-robot"></i>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Side: Content & Highlight Cards -->
-        <div class="about-content">
-          <p class="section-tag">ABOUT ME</p>
-          <h2 class="about-name">Ranjit Kumar</h2>
-          <h3 class="about-subtitle">Full Stack Developer</h3>
-
-          <p class="about-description">
-            Hi, I'm Ranjit Kumar, a passionate Full Stack Developer with
-            knowledge of MERN Stack and PHP development. I am currently pursuing
-            B.Tech in Computer Science Engineering and undergoing professional
-            training at Sortiq Solutions Private Limited, Mohali, Punjab. I have
-            experience working with HTML, CSS, JavaScript, React.js, Node.js,
-            Express.js, MongoDB, PHP, and MySQL. I enjoy building responsive and
-            user-friendly web applications and continuously improving my
-            technical skills.
+          <p class="hero-description">
+            I build responsive, high-performance and scalable web applications that deliver real-world solutions.
           </p>
 
-          <div class="about-grid">
-            <div class="info-card">
-              <div class="card-icon"><i class="fas fa-briefcase"></i></div>
-              <div class="card-info">
-                <h4>Experience</h4>
-                <p>1 Year Experience</p>
+          <div class="hero-actions">
+            <a href="./pdfs/Ranjit Ai resume.pdf" download="Ranjit_Kumar_CV.pdf" class="hero-button hero-button--primary">
+              Download CV <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </a>
+            <a href="#contactpage" class="hero-button hero-button--secondary">
+              Contact Me <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <article class="employment-card" aria-label="Current employment at VQ Codes Software Solutions Private Limited">
+            <div class="employment-card__topline">
+              <span class="employment-pulse" aria-hidden="true"></span>
+              <span class="employment-card__label">CURRENTLY WORKING AT</span>
+              <span class="employment-card__type">FULL-TIME</span>
+            </div>
+            <h2 class="employment-card__company">VQ Codes Software Solutions Private Limited</h2>
+            <p class="employment-card__role">Full Stack Developer</p>
+            <div class="employment-card__details">
+              <span><i class="fa-regular fa-calendar" aria-hidden="true"></i> September 2026 &ndash; Present</span>
+              <span><i class="fa-regular fa-circle-check" aria-hidden="true"></i> Joined 28 September 2026</span>
+              <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Mohali, Punjab, India</span>
+            </div>
+          </article>
+
+          <div class="hero-tech-marquee" aria-label="Technology stack">
+            <p class="hero-tech-marquee__label">TECHNOLOGIES</p>
+            <div class="hero-tech-marquee__window" id="heroTechMarquee" tabindex="0" aria-label="Scrolling technology stack. Focus to pause.">
+              <div class="hero-tech-marquee__track">
+                <div class="hero-tech-marquee__group">
+                  <span><i class="fab fa-react" aria-hidden="true"></i> React</span>
+                  <span><i class="fab fa-node-js" aria-hidden="true"></i> Node.js</span>
+                  <span><i class="fas fa-leaf" aria-hidden="true"></i> MongoDB</span>
+                  <span><i class="fab fa-php" aria-hidden="true"></i> PHP</span>
+                  <span><i class="fab fa-laravel" aria-hidden="true"></i> Laravel</span>
+                  <span><i class="fas fa-database" aria-hidden="true"></i> MySQL</span>
+                </div>
+                <div class="hero-tech-marquee__group" aria-hidden="true">
+                  <span><i class="fab fa-react" aria-hidden="true"></i> React</span>
+                  <span><i class="fab fa-node-js" aria-hidden="true"></i> Node.js</span>
+                  <span><i class="fas fa-leaf" aria-hidden="true"></i> MongoDB</span>
+                  <span><i class="fab fa-php" aria-hidden="true"></i> PHP</span>
+                  <span><i class="fab fa-laravel" aria-hidden="true"></i> Laravel</span>
+                  <span><i class="fas fa-database" aria-hidden="true"></i> MySQL</span>
+                </div>
               </div>
             </div>
+          </div>
+        </div>
 
-            <div class="info-card">
-              <div class="card-icon"><i class="fas fa-layer-group"></i></div>
-              <div class="card-info">
-                <h4>Speciality</h4>
-                <p>Full Stack</p>
-              </div>
+        <figure class="hero-image">
+          <div class="hero-portrait-frame">
+            <div class="hero-portrait-mask">
+              <picture><source srcset="./images/image%20copy%209.webp" type="image/webp" /><img src="./images/image copy 9.png" alt="Ranjit Kumar" fetchpriority="high" loading="eager" decoding="async" width="1199" height="1312" /></picture>
             </div>
+          </div>
+        </figure>
+      </div>
+    </section>
 
-            <div class="info-card">
-              <div class="card-icon"><i class="fas fa-bullseye"></i></div>
-              <div class="card-info">
-                <h4>Focus</h4>
-                <p>Development</p>
+    <section class="about" id="aboutpage" aria-labelledby="about-title">
+      <div class="about-editorial site-container">
+        <div class="about-copy">
+          <p class="about-kicker" data-about-reveal><span>01</span> ABOUT ME</p>
+          <h2 class="about-title" id="about-title">
+            <span class="about-title__mask"><span class="about-title__line">From web foundations</span></span>
+            <span class="about-title__mask"><span class="about-title__line">to <em>full-stack work.</em></span></span>
+          </h2>
+          <p class="about-lede" data-about-reveal>
+            I enjoy connecting thoughtful interface decisions with reliable application logic, and understanding how each part of a product fits together.
+          </p>
+          <p class="about-body" data-about-reveal>
+            My path into software started with computer science studies and grew through hands-on PHP development training into full-stack work. I continue building across web technologies while exploring emerging AI workflows.
+          </p>
+
+          <div class="about-education" data-about-reveal>
+            <span class="about-detail-label">EDUCATION</span>
+            <div class="about-education__body">
+              <span class="about-education__icon" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+              <div>
+                <h3>B.Tech, Computer Science Engineering</h3>
+                <p>APIIT SD India <span aria-hidden="true">&middot;</span> Panipat</p>
               </div>
             </div>
           </div>
 
-          <div class="about-buttons">
-            <a
-              href="https://github.com"
-              target="_blank"
-              class="btn primary btn-icon-move"
-            >
-              <span>View Projects</span> <i class="fas fa-arrow-right"></i>
-            </a>
-            <a
-              href="https://linkedin.com"
-              target="_blank"
-              class="btn secondary"
-            >
-              <span>Get In Touch</span> <i class="far fa-paper-plane"></i>
-            </a>
+          <div class="about-actions" data-about-reveal>
+            <a class="about-action about-action--dark" href="#projectspage">View Projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="about-action" href="#contactpage">Get in Touch <i class="far fa-paper-plane" aria-hidden="true"></i></a>
           </div>
+        </div>
+
+        <div class="about-journey" aria-label="Professional journey">
+          <div class="about-journey__heading" data-about-reveal>
+            <span class="about-detail-label">PROFESSIONAL JOURNEY</span>
+            <span class="about-journey__rule" aria-hidden="true"></span>
+          </div>
+          <article class="about-career-card about-career-card--current" data-about-reveal>
+            <div class="about-career-card__meta"><span class="about-current-dot" aria-hidden="true"></span><span>CURRENT ROLE</span></div>
+            <h3>Full Stack Developer</h3>
+            <p>VQ Codes Software Solutions Private Limited</p>
+            <span class="about-career-card__place"><i class="fas fa-location-dot" aria-hidden="true"></i> Mohali, Punjab</span>
+          </article>
+          <article class="about-career-card about-career-card--previous" data-about-reveal>
+            <div class="about-career-card__meta"><span class="about-career-card__number">02</span><span>PREVIOUS TRAINING</span></div>
+            <h3>PHP Developer Training</h3>
+            <p>Sortiq Solutions Pvt. Ltd.</p>
+            <span class="about-career-card__place"><i class="fas fa-location-dot" aria-hidden="true"></i> Mohali, Punjab</span>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="skills-section" id="skillspage" data-aos="fade-up">
-      <div class="skills-header">
-        <p class="section-tag">WHAT I WORK WITH</p>
-        <h2 class="skills-title">Skills & <span>Technologies</span></h2>
-        <p class="skills-subtitle">
-          A curated set of tools I use to build modern, scalable, and performant
-          web applications
-        </p>
-      </div>
+    <section class="skills-section" id="skillspage" aria-labelledby="expertise-title">
+      <div class="expertise-shell site-container">
+        <header class="expertise-header">
+          <p class="expertise-kicker" data-expertise-reveal><span>02</span> TECHNICAL EXPERTISE</p>
+          <h2 class="expertise-title" id="expertise-title">
+            <span class="expertise-title__mask"><span class="expertise-title__line">Skills across <em>the stack.</em></span></span>
+          </h2>
+          <p class="expertise-intro" data-expertise-reveal>Tools and technologies from my frontend, backend, data and development workflows.</p>
+        </header>
 
-      <!-- MAIN TRACK SLIDER WRAPPER -->
-      <div class="skills-slider-wrapper">
-        <!-- Loop Track 1: Moving Left -->
-        <div class="skills-track move-left">
-          <!-- Row 1: Original Skill Cards -->
-          <div class="skill-grid-card html">
-            <div class="skill-icon-box"><i class="fab fa-html5"></i></div>
-            <div class="skill-meta">
-              <h4>HTML5</h4>
-              <p>Structure</p>
+        <div class="expertise-grid">
+          <article class="expertise-card expertise-card--frontend" data-expertise-card>
+            <div class="expertise-card__heading">
+              <span class="expertise-card__index">01 / INTERFACES</span>
+              <h3>Frontend Development</h3>
+              <p>Build responsive layouts, component-based interfaces and interactive experiences with semantic HTML, CSS, JavaScript and React.</p>
             </div>
-          </div>
-          <div class="skill-grid-card css">
-            <div class="skill-icon-box"><i class="fab fa-css3-alt"></i></div>
-            <div class="skill-meta">
-              <h4>CSS3</h4>
-              <p>Modern Layouts</p>
+            <div class="expertise-tech-list expertise-tech-list--feature">
+              <span class="expertise-tech"><i class="fab fa-html5" aria-hidden="true"></i>HTML5</span>
+              <span class="expertise-tech"><i class="fab fa-css3-alt" aria-hidden="true"></i>CSS3</span>
+              <span class="expertise-tech"><i class="fab fa-js-square" aria-hidden="true"></i>JavaScript</span>
+              <span class="expertise-tech"><i class="fab fa-react" aria-hidden="true"></i>React.js</span>
+              <span class="expertise-tech"><span class="expertise-tech__monogram" aria-hidden="true">TW</span>Tailwind CSS</span>
+              <span class="expertise-tech"><i class="fab fa-bootstrap" aria-hidden="true"></i>Bootstrap</span>
             </div>
-          </div>
-          <div class="skill-grid-card javascript">
-            <div class="skill-icon-box"><i class="fab fa-js-square"></i></div>
-            <div class="skill-meta">
-              <h4>JavaScript</h4>
-              <p>ES6+ Logic</p>
-            </div>
-          </div>
-          <div class="skill-grid-card bootstrap">
-            <div class="skill-icon-box"><i class="fab fa-bootstrap"></i></div>
-            <div class="skill-meta">
-              <h4>Bootstrap</h4>
-              <p>Framework</p>
-            </div>
-          </div>
-          <div class="skill-grid-card react">
-            <div class="skill-icon-box"><i class="fab fa-react"></i></div>
-            <div class="skill-meta">
-              <h4>React</h4>
-              <p>SPA Components</p>
-            </div>
-          </div>
-          <div class="skill-grid-card node">
-            <div class="skill-icon-box"><i class="fab fa-node-js"></i></div>
-            <div class="skill-meta">
-              <h4>Node.js</h4>
-              <p>Server Runtime</p>
-            </div>
-          </div>
-          <div class="skill-grid-card express">
-            <div class="skill-icon-box"><i class="fas fa-server"></i></div>
-            <div class="skill-meta">
-              <h4>Express.js</h4>
-              <p>REST APIs</p>
-            </div>
-          </div>
+          </article>
 
-          <!-- Duplicated Cards for Seamless Infinite Loop Visuals -->
-          <div class="skill-grid-card html">
-            <div class="skill-icon-box"><i class="fab fa-html5"></i></div>
-            <div class="skill-meta">
-              <h4>HTML5</h4>
-              <p>Structure</p>
+          <article class="expertise-card expertise-card--backend" data-expertise-card>
+            <div class="expertise-card__heading">
+              <span class="expertise-card__index">02 / APPLICATIONS</span>
+              <h3>Backend Development</h3>
+              <p>Develop server-side application logic and REST API workflows with Node.js, Express, PHP and Laravel.</p>
             </div>
-          </div>
-          <div class="skill-grid-card css">
-            <div class="skill-icon-box"><i class="fab fa-css3-alt"></i></div>
-            <div class="skill-meta">
-              <h4>CSS3</h4>
-              <p>Modern Layouts</p>
+            <div class="expertise-tech-list">
+              <span class="expertise-tech"><i class="fab fa-node-js" aria-hidden="true"></i>Node.js</span>
+              <span class="expertise-tech"><i class="fas fa-server" aria-hidden="true"></i>Express.js</span>
+              <span class="expertise-tech"><i class="fab fa-php" aria-hidden="true"></i>PHP</span>
+              <span class="expertise-tech"><i class="fab fa-laravel" aria-hidden="true"></i>Laravel</span>
+              <span class="expertise-tech"><i class="fas fa-code" aria-hidden="true"></i>REST APIs</span>
             </div>
-          </div>
-          <div class="skill-grid-card javascript">
-            <div class="skill-icon-box"><i class="fab fa-js-square"></i></div>
-            <div class="skill-meta">
-              <h4>JavaScript</h4>
-              <p>ES6+ Logic</p>
-            </div>
-          </div>
-          <div class="skill-grid-card bootstrap">
-            <div class="skill-icon-box"><i class="fab fa-bootstrap"></i></div>
-            <div class="skill-meta">
-              <h4>Bootstrap</h4>
-              <p>Framework</p>
-            </div>
-          </div>
-          <div class="skill-grid-card react">
-            <div class="skill-icon-box"><i class="fab fa-react"></i></div>
-            <div class="skill-meta">
-              <h4>React</h4>
-              <p>SPA Components</p>
-            </div>
-          </div>
-          <div class="skill-grid-card node">
-            <div class="skill-icon-box"><i class="fab fa-node-js"></i></div>
-            <div class="skill-meta">
-              <h4>Node.js</h4>
-              <p>Server Runtime</p>
-            </div>
-          </div>
-          <div class="skill-grid-card express">
-            <div class="skill-icon-box"><i class="fas fa-server"></i></div>
-            <div class="skill-meta">
-              <h4>Express.js</h4>
-              <p>REST APIs</p>
-            </div>
-          </div>
-        </div>
+          </article>
 
-        <!-- Loop Track 2: Moving Right (For visual variety) -->
-        <div class="skills-track move-right">
-          <!-- Row 2: Remaining Skill Cards -->
-          <div class="skill-grid-card php">
-            <div class="skill-icon-box"><i class="fab fa-php"></i></div>
-            <div class="skill-meta">
-              <h4>PHP</h4>
-              <p>Scripting Engine</p>
+          <article class="expertise-card expertise-card--database" data-expertise-card>
+            <div class="expertise-card__heading">
+              <span class="expertise-card__index">03 / DATA</span>
+              <h3>Database Management</h3>
+              <p>Work with relational and document databases using MySQL and MongoDB.</p>
             </div>
-          </div>
-          <div class="skill-grid-card laravel">
-            <div class="skill-icon-box"><i class="fab fa-laravel"></i></div>
-            <div class="skill-meta">
-              <h4>Laravel</h4>
-              <p>MVC Framework</p>
+            <div class="expertise-tech-list">
+              <span class="expertise-tech"><i class="fas fa-leaf" aria-hidden="true"></i>MongoDB</span>
+              <span class="expertise-tech"><i class="fas fa-database" aria-hidden="true"></i>MySQL</span>
             </div>
-          </div>
-          <div class="skill-grid-card mongodb">
-            <div class="skill-icon-box"><i class="fas fa-leaf"></i></div>
-            <div class="skill-meta">
-              <h4>MongoDB</h4>
-              <p>NoSQL Layer</p>
-            </div>
-          </div>
-          <div class="skill-grid-card mysql">
-            <div class="skill-icon-box"><i class="fas fa-database"></i></div>
-            <div class="skill-meta">
-              <h4>MySQL</h4>
-              <p>Relational Data</p>
-            </div>
-          </div>
-          <div class="skill-grid-card excel">
-            <div class="skill-icon-box"><i class="far fa-file-excel"></i></div>
-            <div class="skill-meta">
-              <h4>MS Excel</h4>
-              <p>Data Analysis</p>
-            </div>
-          </div>
-          <div class="skill-grid-card word">
-            <div class="skill-icon-box"><i class="far fa-file-word"></i></div>
-            <div class="skill-meta">
-              <h4>MS Word</h4>
-              <p>Documentation</p>
-            </div>
-          </div>
-          <div class="skill-grid-card powerpoint">
-            <div class="skill-icon-box">
-              <i class="far fa-file-powerpoint"></i>
-            </div>
-            <div class="skill-meta">
-              <h4>PowerPoint</h4>
-              <p>Presentation</p>
-            </div>
-          </div>
+          </article>
 
-          <!-- Duplicated Cards for Seamless Infinite Loop Visuals -->
-          <div class="skill-grid-card php">
-            <div class="skill-icon-box"><i class="fab fa-php"></i></div>
-            <div class="skill-meta">
-              <h4>PHP</h4>
-              <p>Scripting Engine</p>
+          <article class="expertise-card expertise-card--ai" data-expertise-card>
+            <div class="expertise-card__heading">
+              <span class="expertise-card__index">04 / EMERGING</span>
+              <h3>AI &amp; Automation</h3>
+              <p>Emerging focus on agentic AI concepts, assistant experiences and practical automation workflows.</p>
             </div>
-          </div>
-          <div class="skill-grid-card laravel">
-            <div class="skill-icon-box"><i class="fab fa-laravel"></i></div>
-            <div class="skill-meta">
-              <h4>Laravel</h4>
-              <p>MVC Framework</p>
+            <div class="expertise-tech-list">
+              <span class="expertise-tech expertise-tech--emerging"><i class="fas fa-brain" aria-hidden="true"></i>Agentic AI <small>Emerging</small></span>
             </div>
-          </div>
-          <div class="skill-grid-card mongodb">
-            <div class="skill-icon-box"><i class="fas fa-leaf"></i></div>
-            <div class="skill-meta">
-              <h4>MongoDB</h4>
-              <p>NoSQL Layer</p>
-            </div>
-          </div>
-          <div class="skill-grid-card mysql">
-            <div class="skill-icon-box"><i class="fas fa-database"></i></div>
-            <div class="skill-meta">
-              <h4>MySQL</h4>
-              <p>Relational Data</p>
-            </div>
-          </div>
-          <div class="skill-grid-card excel">
-            <div class="skill-icon-box"><i class="far fa-file-excel"></i></div>
-            <div class="skill-meta">
-              <h4>MS Excel</h4>
-              <p>Data Analysis</p>
-            </div>
-          </div>
-          <div class="skill-grid-card word">
-            <div class="skill-icon-box"><i class="far fa-file-word"></i></div>
-            <div class="skill-meta">
-              <h4>MS Word</h4>
-              <p>Documentation</p>
-            </div>
-          </div>
-          <div class="skill-grid-card powerpoint">
-            <div class="skill-icon-box">
-              <i class="far fa-file-powerpoint"></i>
-            </div>
-            <div class="skill-meta">
-              <h4>PowerPoint</h4>
-              <p>Presentation</p>
-            </div>
-          </div>
-        </div>
-      </div>
+          </article>
 
-      <!-- Bottom Counter Footer Layout remains same -->
-      <div class="skills-summary-footer">
-        <div class="summary-box">
-          <h3>14+</h3>
-          <p>Technologies</p>
-        </div>
-        <div class="summary-box">
-          <h3>10+</h3>
-          <p>Projects Shipped</p>
-        </div>
-        <div class="summary-box">
-          <h3>1 Year Experience</h3>
-          <p>Years Experience</p>
+          <article class="expertise-card expertise-card--cms" data-expertise-card>
+            <div class="expertise-card__heading">
+              <span class="expertise-card__index">05 / PUBLISHING</span>
+              <h3>CMS Development</h3>
+              <p>Build WordPress website experiences with tailored themes, page layouts and manageable content.</p>
+            </div>
+            <div class="expertise-tech-list">
+              <span class="expertise-tech"><i class="fab fa-wordpress" aria-hidden="true"></i>WordPress</span>
+            </div>
+          </article>
+
+          <article class="expertise-card expertise-card--tools" data-expertise-card>
+            <div class="expertise-card__heading">
+              <span class="expertise-card__index">06 / WORKFLOW</span>
+              <h3>Development Tools</h3>
+              <p>Use Git and GitHub for version control, Postman for API work and VS Code in everyday development.</p>
+            </div>
+            <div class="expertise-tech-list">
+              <span class="expertise-tech"><i class="fab fa-git-alt" aria-hidden="true"></i>Git</span>
+              <span class="expertise-tech"><i class="fab fa-github" aria-hidden="true"></i>GitHub</span>
+              <span class="expertise-tech"><i class="fas fa-paper-plane" aria-hidden="true"></i>Postman</span>
+              <span class="expertise-tech"><i class="fas fa-code" aria-hidden="true"></i>VS Code</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="projects-section" id="projectspage" data-aos="fade-up">
-      <div class="projects-header">
+    <section class="services-section" id="servicespage" aria-labelledby="services-title">
+      <div class="services-shell site-container">
+        <header class="services-header" data-services-reveal>
+          <p class="services-kicker"><span>03</span> WHAT I CAN DO</p>
+          <h2 class="services-title" id="services-title">Professional <em>Services</em></h2>
+          <p class="services-intro">Practical development support for the ideas and systems behind your website.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card service-card--featured" data-service-card>
+            <div class="service-card__top"><span class="service-card__index">01 / PRODUCT BUILD</span><span class="service-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg></span></div>
+            <div class="service-card__copy"><h3>Full Stack Development</h3><p>End-to-end web applications shaped across the interface, server-side logic and data workflows, with the pieces connected into a cohesive product.</p><ul class="service-deliverables" aria-label="Typical deliverables"><li>Frontend interfaces</li><li>Server-side logic</li><li>Data workflows</li><li>Frontend and backend integration</li></ul></div>
+            <a class="service-card__link" href="#contactpage">Discuss full stack work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="service-card" data-service-card>
+            <div class="service-card__top"><span class="service-card__index">02 / WEB EXPERIENCE</span><span class="service-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg></span></div>
+            <div class="service-card__copy"><h3>Custom Web Development</h3><p>Purpose-built web experiences planned around your product, content and team workflows, with responsive layouts tailored to the project.</p><ul class="service-deliverables" aria-label="Typical deliverables"><li>Custom website</li><li>Responsive page layouts</li><li>Product-focused structure</li><li>Content presentation</li></ul></div>
+            <a class="service-card__link" href="#contactpage">Plan a website <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="service-card" data-service-card>
+            <div class="service-card__top"><span class="service-card__index">03 / APPLICATION LAYER</span><span class="service-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 17.5h.01M11 8h6M11 18h6"/></svg></span></div>
+            <div class="service-card__copy"><h3>Backend &amp; API Development</h3><p>Backend services and API endpoints that connect application features, server-side logic and data flows.</p><ul class="service-deliverables" aria-label="Typical deliverables"><li>Backend services</li><li>REST API endpoints</li><li>Application logic</li><li>Feature and data connections</li></ul></div>
+            <a class="service-card__link" href="#contactpage">Discuss backend work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="service-card" data-service-card>
+            <div class="service-card__top"><span class="service-card__index">04 / CONTENT PLATFORMS</span><span class="service-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span></div>
+            <div class="service-card__copy"><h3>WordPress Development</h3><p>Custom WordPress experiences with clear page structures and content that remains straightforward for site owners to manage.</p><ul class="service-deliverables" aria-label="Typical deliverables"><li>Custom themes</li><li>Page layouts</li><li>Content structure</li><li>Manageable publishing</li></ul></div>
+            <a class="service-card__link" href="#contactpage">Build with WordPress <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="service-card service-card--soft" data-service-card>
+            <div class="service-card__top"><span class="service-card__index">05 / EMERGING TECHNOLOGY</span><span class="service-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 14 1.1 2.9L23 18l-2.9 1.1L19 22l-1.1-2.9L15 18l2.9-1.1L19 14Z"/></svg></span></div>
+            <div class="service-card__copy"><h3>AI Integration</h3><p>Bring selected AI capabilities into web products through a focused integration that fits the product workflow and user experience.</p><ul class="service-deliverables" aria-label="Typical deliverables"><li>AI feature planning</li><li>Model or API integration</li><li>Assistant workflows</li><li>Request and response handling</li></ul></div>
+            <a class="service-card__link" href="#contactpage">Explore AI integration <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <article class="service-card service-card--maintenance" data-service-card>
+            <div class="service-card__top"><span class="service-card__index">06 / CONTINUOUS CARE</span><span class="service-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a5 5 0 0 0-6.9 6.9L3 18l3 3 4.8-4.8a5 5 0 0 0 6.9-6.9L14 13l-3-3 3.7-3.7Z"/></svg></span></div>
+            <div class="service-card__copy"><h3>Website Maintenance</h3><p>Steady technical care for an existing website, from routine updates and issue fixes to compatibility and content adjustments.</p><ul class="service-deliverables" aria-label="Typical deliverables"><li>Routine updates</li><li>Issue fixes</li><li>Compatibility checks</li><li>Content adjustments</li></ul></div>
+            <a class="service-card__link" href="#contactpage">Maintain my website <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projectspage" aria-labelledby="projects-title">
+      <div class="projects-header site-container">
         <p class="section-tag">MY RECENT WORK</p>
-        <h2 class="projects-title">
+        <h2 class="projects-title" id="projects-title">
           Featured <span class="gradient-text">Projects</span>
         </h2>
         <p class="projects-subtitle">
-          A collection of web applications built with clean architecture, robust
-          backends, and beautiful user interfaces.
+          Selected work spanning responsive interfaces, full-stack workflows and product-focused web experiences.
         </p>
 
         <!-- Premium Project Filter Tabs -->
-        <div class="project-filters">
-          <button class="filter-btn active" data-filter="all">
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true" type="button">
             All Projects
           </button>
-          <button class="filter-btn" data-filter="fullstack">Full Stack</button>
-          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="fullstack" aria-pressed="false" type="button">Full Stack</button>
+          <button class="filter-btn" data-filter="frontend" aria-pressed="false" type="button">Frontend</button>
         </div>
       </div>
 
       <!-- Main Projects Dashboard Grid -->
-      <div class="projects-grid">
+      <div class="projects-grid site-container">
         <!-- PROJECT 1: Traveling Application -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img src="./images/traveling.jpeg" alt="Traveling Application" />
+            <img src="./images/traveling.jpeg" alt="Traveling Application project screenshot" loading="lazy" decoding="async" width="1600" height="900" />
             <div class="project-overlay">
               <a
                 href="https://my-first-pro-eight.vercel.app/#"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn"
                 ><i class="fas fa-external-link-alt"></i> Live Demo</a
               >
               <a
                 href="https://github.com/Er-Ranjit/My-first-pro"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn src-code"
                 ><i class="fab fa-github"></i> Code</a
               >
@@ -678,14 +466,11 @@
           <div class="project-info-block">
             <span class="project-tag-bubble">Frontend Website</span>
             <h3>Traveling Application</h3>
-            <p>
-              A beautiful immersive tour and travel planning responsive
-              interface packing interactive dynamic flight bookings catalogs
-              schemas.
-            </p>
+            <p>A responsive travel-planning experience for exploring destinations, browsing flight options and organizing trip details.</p>
+            <ul class="project-highlights" aria-label="Project highlights"><li>Destination discovery</li><li>Flight options</li><li>Trip details</li></ul>
             <div class="project-tech-used">
-              <span>HTML5</span> <span>CSS3</span> <span>Bootstrap</span>
-              <span>JavaScript</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</span> <span class="project-tech-chip"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</span> <span class="project-tech-chip"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i>Bootstrap</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span>
             </div>
           </div>
         </div>
@@ -693,17 +478,17 @@
         <!-- PROJECT 2: School Application -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img src="./images/school.jpeg" alt="School Application" />
+            <img src="./images/school.jpeg" alt="School Application project screenshot" loading="lazy" decoding="async" width="1536" height="1024" />
             <div class="project-overlay">
               <a
                 href="https://sanskar-vidya-mandir-school-hftz-248uhq640.vercel.app/"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn"
                 ><i class="fas fa-external-link-alt"></i> Live Demo</a
               >
               <a
                 href="https://github.com/Er-Ranjit/Sanskar-Vidya-Mandir-School"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn src-code"
                 ><i class="fab fa-github"></i> Code</a
               >
@@ -712,13 +497,11 @@
           <div class="project-info-block">
             <span class="project-tag-bubble">Frontend Website</span>
             <h3>School Application</h3>
-            <p>
-              An educational institute information management system tracking
-              batch metrics with seamless course listing arrays loops.
-            </p>
+            <p>A school information experience presenting courses, class details and institute resources in a clear, accessible layout.</p>
+            <ul class="project-highlights" aria-label="Project highlights"><li>Courses</li><li>Class details</li><li>Institute resources</li></ul>
             <div class="project-tech-used">
-              <span>HTML5</span> <span>CSS3</span> <span>Bootstrap</span>
-              <span>JavaScript</span> <span>Firebase</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</span> <span class="project-tech-chip"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</span> <span class="project-tech-chip"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i>Bootstrap</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span> <span class="project-tech-chip"><i class="fa-solid fa-fire" aria-hidden="true"></i>Firebase</span>
             </div>
           </div>
         </div>
@@ -726,17 +509,17 @@
         <!-- PROJECT 3: Fitness Tracking -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img src="./images/fitness.jpeg" alt="Fitness Tracking" />
+            <img src="./images/fitness.jpeg" alt="Fitness Tracking project screenshot" loading="lazy" decoding="async" width="1536" height="1024" />
             <div class="project-overlay">
               <a
                 href="https://fitness-tracking-web-sigma.vercel.app/dashboard"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn"
                 ><i class="fas fa-external-link-alt"></i> Live Demo</a
               >
               <a
                 href="https://github.com/Er-Ranjit/Fitness-tracking-web"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn src-code"
                 ><i class="fab fa-github"></i> Code</a
               >
@@ -745,13 +528,11 @@
           <div class="project-info-block">
             <span class="project-tag-bubble">Frontend Website</span>
             <h3>Fitness Tracking</h3>
-            <p>
-              Real-time health activity tracking workspace displaying daily data
-              calorie charts metrics configurations analytics sheets.
-            </p>
+            <p>A fitness dashboard for reviewing activity data, calorie metrics and visual progress summaries.</p>
+            <ul class="project-highlights" aria-label="Project highlights"><li>Activity data</li><li>Calorie metrics</li><li>Progress summaries</li></ul>
             <div class="project-tech-used">
-              <span>HTML5</span> <span>CSS3</span> <span>Bootstrap</span>
-              <span>JavaScript</span> <span>React.js</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</span> <span class="project-tech-chip"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</span> <span class="project-tech-chip"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i>Bootstrap</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span> <span class="project-tech-chip"><i class="fa-brands fa-react" aria-hidden="true"></i>React.js</span>
             </div>
           </div>
         </div>
@@ -759,17 +540,17 @@
         <!-- PROJECT 4: Interactive Demo Website -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img src="./images/demo-website.png" alt="Create Demo Website" />
+            <picture><source srcset="./images/demo-website.webp" type="image/webp" /><img src="./images/demo-website.png" alt="Interactive Design UI project screenshot" loading="lazy" decoding="async" width="1908" height="838" /></picture>
             <div class="project-overlay">
               <a
                 href="https://interactive-demo-website.vercel.app/"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn"
                 ><i class="fas fa-external-link-alt"></i> Live Demo</a
               >
               <a
                 href="https://github.com/Er-Ranjit/-Interactive-Demo-Website"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn src-code"
                 ><i class="fab fa-github"></i> Code</a
               >
@@ -778,14 +559,11 @@
           <div class="project-info-block">
             <span class="project-tag-bubble">UI/UX Design</span>
             <h3>Interactive Design UI</h3>
-            <p>
-              A hyper-responsive, lightning-fast digital design portfolio
-              concept system packing highly modern glass grid sections
-              mechanics.
-            </p>
+            <p>A responsive portfolio concept built around modular sections, glass-inspired surfaces and a clear visual hierarchy.</p>
+            <ul class="project-highlights" aria-label="Project highlights"><li>Modular sections</li><li>Glass-inspired surfaces</li><li>Visual hierarchy</li></ul>
             <div class="project-tech-used">
-              <span>HTML5</span> <span>CSS3</span> <span>Bootstrap</span>
-              <span>JavaScript</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</span> <span class="project-tech-chip"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i>CSS3</span> <span class="project-tech-chip"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i>Bootstrap</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span>
             </div>
           </div>
         </div>
@@ -793,20 +571,17 @@
         <!-- PROJECT 5: Smart Enterprise Inventory System -->
         <div class="project-card" data-category="frontend">
           <div class="project-image-box">
-            <img
-              src="./images/smart.png"
-              alt="Smart Enterprise Inventory System"
-            />
+            <picture><source srcset="./images/smart.webp" type="image/webp" /><img src="./images/smart.png" alt="Smart Enterprise Inventory project screenshot" loading="lazy" decoding="async" width="1910" height="865" /></picture>
             <div class="project-overlay">
               <a
                 href="https://smart-enterprise-inventory-system.vercel.app/"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn"
                 ><i class="fas fa-external-link-alt"></i> Live Demo</a
               >
               <a
                 href="https://github.com/Er-Ranjit/Smart-Enterprise-Inventory-System"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn src-code"
                 ><i class="fab fa-github"></i> Code</a
               >
@@ -817,13 +592,10 @@
               >AI & Automation System</span
             >
             <h3>Smart Enterprise Inventory</h3>
-            <p>
-              A centralized platform that uses Artificial Intelligence (AI) and
-              automation to track, manage, and optimize supply chain assets in
-              real time.
-            </p>
+            <p>An inventory management experience focused on asset tracking, supply-chain visibility and AI-assisted workflow ideas.</p>
+            <ul class="project-highlights" aria-label="Project highlights"><li>Asset tracking</li><li>Supply-chain visibility</li><li>AI-assisted workflow ideas</li></ul>
             <div class="project-tech-used">
-              <span>HTML5</span> <span>Tailwind CSS</span> <span>React.js</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-html5" aria-hidden="true"></i>HTML5</span> <span class="project-tech-chip"><i class="fa-solid fa-wind" aria-hidden="true"></i>Tailwind CSS</span> <span class="project-tech-chip"><i class="fa-brands fa-react" aria-hidden="true"></i>React.js</span>
             </div>
           </div>
         </div>
@@ -831,20 +603,17 @@
         <!-- PROJECT 6: Online Construction Material Booking -->
         <div class="project-card" data-category="fullstack">
           <div class="project-image-box">
-            <img
-              src="./images/cunstruction.jpeg"
-              alt="Online Construction Material Booking System"
-            />
+            <picture><source srcset="./images/cunstruction.webp" type="image/webp" /><img src="./images/cunstruction.jpeg" alt="Construction Booking System project screenshot" loading="lazy" decoding="async" width="1536" height="1024" /></picture>
             <div class="project-overlay">
               <a
                 href="https://ranjit-construction-material-bookin.vercel.app/"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn"
                 ><i class="fas fa-external-link-alt"></i> Live Demo</a
               >
               <a
                 href="https://github.com/Er-Ranjit/ranjit-construction-material-booking-system"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn src-code"
                 ><i class="fab fa-github"></i> Code</a
               >
@@ -853,14 +622,11 @@
           <div class="project-info-block">
             <span class="project-tag-bubble">MERN Stack Website</span>
             <h3>Construction Booking System</h3>
-            <p>
-              An agile logistics system enabling builders to secure concrete
-              supply chains, calculate volumes, and register online payments
-              securely.
-            </p>
+            <p>A construction-material booking workflow for supplier discovery, volume calculations and online order requests.</p>
+            <ul class="project-highlights" aria-label="Project highlights"><li>Supplier discovery</li><li>Volume calculations</li><li>Online order requests</li></ul>
             <div class="project-tech-used">
-              <span>React</span> <span>Node.js</span> <span>Express</span>
-              <span>MongoDB</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-react" aria-hidden="true"></i>React</span> <span class="project-tech-chip"><i class="fa-brands fa-node-js" aria-hidden="true"></i>Node.js</span> <span class="project-tech-chip"><i class="fa-solid fa-server" aria-hidden="true"></i>Express</span>
+              <span class="project-tech-chip"><i class="fa-solid fa-database" aria-hidden="true"></i>MongoDB</span>
             </div>
           </div>
         </div>
@@ -868,18 +634,11 @@
         <!-- PROJECT 7: Full Stack (PHP/Laravel Portfolio Base) -->
         <div class="project-card" data-category="fullstack">
           <div class="project-image-box">
-            <img
-              src="./images//coomig-website.jpeg"
-              alt="E-Commerce Laravel Application"
-              onerror="this.src = 'https://unsplash.com'"
-            />
+            <picture><source srcset="./images/coomig-website.webp" type="image/webp" /><img src="./images/coomig-website.jpeg" alt="Advanced PHP Portal project screenshot" loading="lazy" decoding="async" width="1536" height="1024" /></picture>
             <div class="project-overlay">
-              <a href="#" target="_blank" class="project-link-btn"
-                ><i class="fas fa-external-link-alt"></i> Live Demo</a
-              >
               <a
                 href="https://github.com/Er-Ranjit"
-                target="_blank"
+                target="_blank" rel="noopener noreferrer"
                 class="project-link-btn src-code"
                 ><i class="fab fa-github"></i> Code</a
               >
@@ -888,294 +647,136 @@
           <div class="project-info-block">
             <span class="project-tag-bubble">Laravel Web Portal</span>
             <h3>Advanced PHP Portal</h3>
-            <p>
-              A full-featured server-side solution packing secure MVC
-              structures, multi-role authentication engines, and query routers.
-            </p>
+            <p>A PHP and Laravel portal centered on role-aware access, server-side workflows and MySQL-backed records.</p>
+            <ul class="project-highlights" aria-label="Project highlights"><li>Role-aware access</li><li>Server-side workflows</li><li>MySQL-backed records</li></ul>
             <div class="project-tech-used">
-              <span>PHP</span> <span>Laravel</span> <span>MySQL</span>
-              <span>Bootstrap</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-php" aria-hidden="true"></i>PHP</span> <span class="project-tech-chip"><i class="fa-brands fa-laravel" aria-hidden="true"></i>Laravel</span> <span class="project-tech-chip"><i class="fa-solid fa-database" aria-hidden="true"></i>MySQL</span>
+              <span class="project-tech-chip"><i class="fa-brands fa-bootstrap" aria-hidden="true"></i>Bootstrap</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="timeline-section" id="experiencepage">
-      <div class="timeline-header" data-aos="fade-up">
-        <p class="section-tag">MY JOURNEY</p>
-        <h2 class="timeline-title">
-          Education & <span class="gradient-text">Experience</span>
-        </h2>
-        <p class="timeline-subtitle">
-          A detailed timeline of my academic background, professional training,
-          and content creation milestones.
-        </p>
-      </div>
+    <section class="timeline-section" id="experiencepage" aria-labelledby="career-title">
+      <div class="career-shell site-container">
+        <header class="timeline-header career-header">
+          <p class="career-kicker" data-career-reveal>CAREER &amp; EDUCATION</p>
+          <h2 class="timeline-title" id="career-title">Education <span>&amp; Experience</span></h2>
+          <p class="timeline-subtitle">A concise record of my professional journey and computer science education.</p>
+        </header>
 
-      <!-- Main Vertical Timeline Spine Track -->
-      <div class="timeline-container">
-        <div class="timeline-line"></div>
-
-        <!-- NODE 1: B.Tech Degree -->
-        <div class="timeline-item left-item" data-aos="fade-right">
-          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
-          <div class="timeline-card">
-            <span class="timeline-date">Graduation</span>
-            <h3>Bachelor of Technology (CSE)</h3>
-            <h4>APIIT SD India College</h4>
-            <h4 class="sub-stream">Computer Science & Engineering</h4>
-            <span class="location-tag"
-              ><i class="fas fa-map-marker-alt"></i> Panipat, Haryana</span
-            >
-            <p>
-              Currently pursuing B.Tech in Computer Science & Engineering with a
-              strong focus on Web Development, Database Management, Software
-              Engineering, and Modern Full Stack Technologies.
-            </p>
-          </div>
-        </div>
-
-        <!-- NEW NODE 2: Agentic AI Learning (Added Here) -->
-        <div class="timeline-item right-item" data-aos="fade-left">
-          <div class="timeline-dot ai-dot"><i class="fas fa-robot"></i></div>
-          <div class="timeline-card ai-card">
-            <span class="timeline-date ai-date">Learning & Upskilling</span>
-            <h3>Agentic AI & LLM Engineering</h3>
-            <h4>Self-Paced Research & Development</h4>
-            <span class="location-tag"
-              ><i class="fas fa-brain"></i> Advanced AI Agents</span
-            >
-            <p>
-              Currently deep-diving into Agentic AI, Autonomous AI Agents, and
-              Large Language Models (LLMs). Learning to design intelligent
-              workflows, multi-agent systems, and integrate conversational AI
-              reasoning with full-stack software development.
-            </p>
-          </div>
-        </div>
-
-        <!-- NODE 3: 3-Month Training (Sortiq Solutions) -->
-        <div class="timeline-item left-item" data-aos="fade-right">
-          <div class="timeline-dot experience-dot">
-            <i class="fas fa-laptop-code"></i>
-          </div>
-          <div class="timeline-card highlight-card">
-            <span class="timeline-date highlight-date">3 Months Training</span>
-            <h3>PHP Full Stack Development</h3>
-            <h4>Sortiq Solutions Private Limited.</h4>
-            <span class="location-tag"
-              ><i class="fas fa-map-marker-alt"></i> Mohali, Punjab</span
-            >
-            <p>
-              Currently undergoing 3 months of professional industrial training
-              in PHP Full Stack Development. Learning Core PHP, MySQL,
-              JavaScript, Bootstrap, Git & GitHub, REST APIs, Responsive Web
-              Design, and real-world project development practices.
-            </p>
-          </div>
-        </div>
-
-        <!-- NODE 4: 45 Days Internship (Web Design & Dev) -->
-        <div class="timeline-item right-item" data-aos="fade-left">
-          <div class="timeline-dot experience-dot">
-            <i class="fas fa-briefcase"></i>
-          </div>
-          <div class="timeline-card">
-            <span class="timeline-date">45 Days Internship</span>
-            <h3>Web Design & Development Intern</h3>
-            <h4>Solitaire Infosystems Pvt. Ltd.</h4>
-            <h4 class="sub-stream">Professional Industry Training</h4>
-            <span class="location-tag"
-              ><i class="fas fa-map-marker-alt"></i> Mohali, Punjab</span
-            >
-            <p>
-              Gained hands-on experience building highly responsive modern user
-              interfaces, writing clean layout logic, and mastering UI
-              adjustments.
-            </p>
-          </div>
-        </div>
-
-        <!-- NODE 5: YouTube Content Creator -->
-        <div class="timeline-item left-item" data-aos="fade-right">
-          <div class="timeline-dot creator-dot">
-            <i class="fab fa-youtube"></i>
-          </div>
-          <div class="timeline-card youtube-card">
-            <span class="timeline-date youtube-date">Content Creation</span>
-            <h3>Tech Content Creator</h3>
-            <h4>YouTube Channel Network</h4>
-            <div class="youtube-stats">
-              <span><i class="fas fa-users"></i> 500+ Subscribers</span>
+        <div class="career-timeline" aria-label="Education and professional experience">
+          <article class="career-entry career-entry--current" data-career-card>
+            <span class="career-entry__node" aria-hidden="true"><i class="fas fa-briefcase"></i></span>
+            <div class="career-card">
+              <div class="career-card__topline">
+                <span class="career-card__type"><span class="career-status-dot" aria-hidden="true"></span> CURRENT ROLE</span>
+                <span class="career-card__date">28 SEP 2026 ? PRESENT</span>
+              </div>
+              <div class="career-card__identity">
+                <span class="career-card__mark" aria-hidden="true">VQ</span>
+                <div>
+                  <h3>Full Stack Developer</h3>
+                  <p class="career-card__organization">VQ Codes Software Solutions Private Limited</p>
+                </div>
+              </div>
+              <p class="career-card__location"><i class="fas fa-location-dot" aria-hidden="true"></i> Mohali, Punjab, India</p>
             </div>
-            <span class="location-tag"
-              ><i class="fas fa-map-marker-alt"></i> Mohali, Punjab</span
-            >
-            <p>
-              Creating programming tutorials, developer roadmaps, and tech
-              reviews to simplify web concepts for the developer community.
-            </p>
-          </div>
-        </div>
+          </article>
 
-        <!-- NODE 6: 12th Standard -->
-        <div class="timeline-item right-item" data-aos="fade-left">
-          <div class="timeline-dot"><i class="fas fa-school"></i></div>
-          <div class="timeline-card">
-            <span class="timeline-date">Higher Secondary</span>
-            <h3>12th Standard Examination</h3>
-            <h4>A.N.S College</h4>
-            <h4 class="sub-stream">Science Stream Core</h4>
-            <span class="location-tag"
-              ><i class="fas fa-map-marker-alt"></i> Nabinagar Road, Aurangabad,
-              Bihar</span
-            >
-            <p>
-              Completed senior secondary school curriculum with a strong
-              mathematical analytical background and core science concepts.
-            </p>
-          </div>
-        </div>
+          <article class="career-entry" data-career-card>
+            <span class="career-entry__node" aria-hidden="true"><i class="fas fa-code"></i></span>
+            <div class="career-card">
+              <div class="career-card__topline">
+                <span class="career-card__type">PREVIOUS TRAINING</span>
+              </div>
+              <div class="career-card__identity">
+                <span class="career-card__mark career-card__mark--training" aria-hidden="true"><i class="fas fa-terminal"></i></span>
+                <div>
+                  <h3>PHP Developer Training</h3>
+                  <p class="career-card__organization">Sortiq Solutions Pvt. Ltd.</p>
+                </div>
+              </div>
+              <p class="career-card__location"><i class="fas fa-location-dot" aria-hidden="true"></i> Mohali, Punjab</p>
+            </div>
+          </article>
 
-        <!-- NODE 7: 10th Standard -->
-        <div class="timeline-item left-item" data-aos="fade-right">
-          <div class="timeline-dot"><i class="fas fa-book"></i></div>
-          <div class="timeline-card">
-            <span class="timeline-date">High School</span>
-            <h3>10th Standard Examination</h3>
-            <h4>MG+2 High School</h4>
-            <h4 class="sub-stream">General Matriculation</h4>
-            <span class="location-tag"
-              ><i class="fas fa-map-marker-alt"></i> Naur Nabinagar Road,
-              Aurangabad, Bihar</span
-            >
-            <p>
-              Successfully passed general high school metrics layout covering
-              basic logical sciences, computational data, and analytics
-              foundations.
-            </p>
-          </div>
+          <article class="career-entry career-entry--education" data-career-card>
+            <span class="career-entry__node" aria-hidden="true"><i class="fas fa-graduation-cap"></i></span>
+            <div class="career-card">
+              <div class="career-card__topline">
+                <span class="career-card__type">EDUCATION</span>
+              </div>
+              <div class="career-card__identity">
+                <span class="career-card__mark career-card__mark--education" aria-hidden="true"><i class="fas fa-book-open"></i></span>
+                <div>
+                  <h3>B.Tech, Computer Science Engineering</h3>
+                  <p class="career-card__organization">APIIT SD India</p>
+                </div>
+              </div>
+              <p class="career-card__location"><i class="fas fa-location-dot" aria-hidden="true"></i> Panipat, Haryana, India</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contactpage" data-aos="fade-up">
-      <div class="contact-container">
-        <!-- Left Column: Direct Connect Details -->
-        <div class="contact-info-panel">
-          <p class="section-tag">LET'S CONNECT</p>
-          <h2 class="contact-title">
-            Let's Build Something
-            <span class="gradient-text">Great Together!</span>
-          </h2>
-          <p class="contact-subtitle">
-            Have a project, job opening, or want to discuss a YouTube tutorial
-            layout? Drop a line and I'll get back to you within 24 hours.
-          </p>
+    <section class="contact-section" id="contactpage" aria-labelledby="contact-title">
+      <div class="contact-container site-container">
+        <div class="contact-info-panel" data-contact-reveal>
+          <p class="contact-kicker"><span>LET'S CONNECT</span><i aria-hidden="true"></i></p>
+          <h2 class="contact-title" id="contact-title">Have a project in <em>mind?</em></h2>
+          <p class="contact-subtitle">Tell me a little about what you are building. I will get back to you to discuss the next steps.</p>
 
           <div class="contact-details-list">
+            <a class="contact-detail-card" href="mailto:ranjitkumar728064@gmail.com">
+              <span class="detail-icon" aria-hidden="true"><i class="far fa-envelope"></i></span>
+              <span class="detail-meta"><small>EMAIL</small><strong>ranjitkumar728064@gmail.com</strong></span>
+              <svg class="contact-detail-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
             <div class="contact-detail-card">
-              <div class="detail-icon"><i class="fas fa-envelope"></i></div>
-              <div class="detail-meta">
-                <h4>Email Me Directly</h4>
-                <p>
-                  <a href="mailto:ranjitkumar728064@gmail.com"
-                    >ranjitkumar728064@gmail.com</a
-                  >
-                </p>
-              </div>
-            </div>
-
-            <div class="contact-detail-card">
-              <div class="detail-icon">
-                <i class="fas fa-map-marked-alt"></i>
-              </div>
-              <div class="detail-meta">
-                <h4>Current Hub Location</h4>
-                <p>Mohali, Punjab, India</p>
-              </div>
+              <span class="detail-icon" aria-hidden="true"><i class="fas fa-location-dot"></i></span>
+              <span class="detail-meta"><small>BASED IN</small><strong>Mohali, Punjab, India</strong></span>
             </div>
           </div>
 
-          <!-- Social Sync Handles Track -->
-          <div class="contact-social-track">
-            <a
-              href="https://github.com"
-              target="_blank"
-              class="social-bubble github-bubble"
-              title="GitHub"
-              ><i class="fab fa-github"></i
-            ></a>
-            <a
-              href="https://linkedin.com"
-              target="_blank"
-              class="social-bubble linkedin-bubble"
-              title="LinkedIn"
-              ><i class="fab fa-linkedin-in"></i
-            ></a>
-            <a
-              href="https://youtube.com"
-              target="_blank"
-              class="social-bubble youtube-bubble"
-              title="YouTube Channel"
-              ><i class="fab fa-youtube"></i
-            ></a>
-            <a
-              href="https://instagram.com"
-              target="_blank"
-              class="social-bubble instagram-bubble"
-              title="Instagram"
-              ><i class="fab fa-instagram"></i
-            ></a>
+          <div class="contact-social-track" aria-label="Social profiles">
+            <a href="https://github.com/Er-Ranjit" target="_blank" rel="noopener noreferrer" class="social-bubble" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/ranjit-kumar-5072b033b" target="_blank" rel="noopener noreferrer" class="social-bubble" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@MagahiPanchayatComedy" target="_blank" rel="noopener noreferrer" class="social-bubble" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/br26_coder_6205" target="_blank" rel="noopener noreferrer" class="social-bubble" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
           </div>
         </div>
 
-        <!-- Right Column: Interactive Secure Message Form -->
-        <div class="contact-form-panel">
+        <div class="contact-form-panel" data-contact-reveal>
+          <div class="contact-form-heading"><span>START A CONVERSATION</span><p>Share the essentials and I?ll follow up by email.</p></div>
           <form class="premium-interactive-form" id="portfolioContactForm">
             <div class="form-input-group">
-              <label for="userName">Full Name</label>
               <div class="input-wrapper">
-                <i class="far fa-user"></i>
-                <input
-                  type="text"
-                  id="userName"
-                  placeholder="John Doe"
-                  required
-                />
+                <i class="far fa-user" aria-hidden="true"></i>
+                <input type="text" id="userName" name="name" placeholder=" " autocomplete="name" minlength="2" maxlength="100" required />
+                <label for="userName">Full name</label>
               </div>
             </div>
-
             <div class="form-input-group">
-              <label for="userEmail">Email Address</label>
               <div class="input-wrapper">
-                <i class="far fa-envelope"></i>
-                <input
-                  type="email"
-                  id="userEmail"
-                  placeholder="john@gmail.com"
-                  required
-                />
+                <i class="far fa-envelope" aria-hidden="true"></i>
+                <input type="email" id="userEmail" name="email" placeholder=" " autocomplete="email" maxlength="254" required />
+                <label for="userEmail">Email address</label>
               </div>
             </div>
-
             <div class="form-input-group">
-              <label for="userMessage">Your Message</label>
               <div class="input-wrapper textarea-wrapper">
-                <i class="far fa-comment-alt"></i>
-                <textarea
-                  id="userMessage"
-                  rows="5"
-                  placeholder="Hi Ranjit, I love your portfolio..."
-                  required
-                ></textarea>
+                <i class="far fa-comment-alt" aria-hidden="true"></i>
+                <textarea id="userMessage" name="message" rows="4" placeholder=" " minlength="10" maxlength="5000" required></textarea>
+                <label for="userMessage">How can I help?</label>
               </div>
             </div>
-
-            <button type="submit" class="btn primary btn-submit-form">
-              <span>Send Secure Message</span>
-              <i class="far fa-paper-plane"></i>
+            <p class="contact-form-status" id="contactFormStatus" role="status" aria-live="polite" aria-atomic="true"></p>
+            <button type="submit" class="btn primary btn-submit-form contact-submit">
+              <span>Send a message</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg>
             </button>
           </form>
         </div>
@@ -1201,123 +802,67 @@
       </div>
     </div>
 
-    <!-- ULTRA PREMIUM PORTFOLIO FOOTER SHIELD -->
-    <footer class="portfolio-footer-block">
-      <div class="footer-main-grid">
-        <!-- COLUMN 1: Short Brand Intro -->
-        <div class="footer-col brand-col">
-          <div class="footer-logo">
-            <span class="logo-box">RK</span> / Ranjit Kumar
-          </div>
-          <p class="brand-pitch">
-            Building high-performance MERN & Laravel web platforms that bridge
-            the gap between elegant UI aesthetics and secure backend databases
-            infrastructure architectures.
-          </p>
+    </main>
+
+    <footer class="portfolio-footer-block" aria-label="Site footer">
+      <div class="footer-main-grid site-container">
+        <div class="footer-col brand-col" data-footer-reveal>
+          <a class="footer-brand" href="#homepage" aria-label="ARL.Solution home">
+            <img src="./images/arl-solution-transparent.png" alt="ARL.Solution, Web Development and AI Solutions" loading="lazy" decoding="async" width="1386" height="339" />
+          </a>
+          <p class="brand-pitch">Full Stack Developer creating responsive web experiences and practical application backends.</p>
+          <span class="footer-location"><i class="fas fa-location-dot" aria-hidden="true"></i> Mohali, Punjab, India</span>
         </div>
 
-        <!-- COLUMN 2: Quick Links Maps -->
-        <div class="footer-col links-col">
-          <h3>Quick Navigation</h3>
+        <nav class="footer-col links-col" aria-label="Footer navigation" data-footer-reveal>
+          <h3>Explore</h3>
           <ul class="footer-links-list">
-            <li>
-              <a href="#homepage"><i class="fas fa-chevron-right"></i> Home</a>
-            </li>
-            <li>
-              <a href="#aboutpage"
-                ><i class="fas fa-chevron-right"></i> About Me</a
-              >
-            </li>
-            <li>
-              <a href="#skillspage"
-                ><i class="fas fa-chevron-right"></i> Core Skills</a
-              >
-            </li>
-            <li>
-              <a href="#projectspage"
-                ><i class="fas fa-chevron-right"></i> Recent Work</a
-              >
-            </li>
-            <li>
-              <a href="#experiencepage"
-                ><i class="fas fa-chevron-right"></i> Journey Timeline</a
-              >
-            </li>
+            <li><a href="#homepage">Home</a></li>
+            <li><a href="#aboutpage">About me</a></li>
+            <li><a href="#skillspage">Expertise</a></li>
+            <li><a href="#experiencepage">Experience</a></li>
+            <li><a href="#projectspage">Projects</a></li>
+            <li><a href="./blog.html">Blog</a></li>
           </ul>
-        </div>
+        </nav>
 
-        <!-- COLUMN 3: Social & Content Stats -->
-        <div class="footer-col social-col">
-          <h3>Connect Everywhere</h3>
-          <p class="social-pitch">
-            Follow my programming pipelines, tech tutorial boards, or view live
-            coding modules repositories links below.
-          </p>
-          <div class="footer-social-bubbles">
-            <a
-              href="https://github.com/Er-Ranjit"
-              target="_blank"
-              class="f-bubble gh-f"
-              title="GitHub Source"
-              ><i class="fab fa-github"></i
-            ></a>
-            <a
-              href="https://www.linkedin.com/in/ranjit-kumar-5072b033b"
-              target="_blank"
-              class="f-bubble li-f"
-              title="LinkedIn Network"
-              ><i class="fab fa-linkedin-in"></i
-            ></a>
-            <a
-              href="https://www.youtube.com/@MagahiPanchayatComedy"
-              target="_blank"
-              class="f-bubble yt-f"
-              title="YouTube Tutorials"
-              ><i class="fab fa-youtube"></i
-            ></a>
-            <a
-              href="https://www.instagram.com/br26_coder_6205"
-              target="_blank"
-              class="f-bubble ig-f"
-              title="Instagram Feeds"
-              ><i class="fab fa-instagram"></i
-            ></a>
+        <nav class="footer-col footer-services" aria-label="Professional services" data-footer-reveal>
+          <h3>Services</h3>
+          <ul class="footer-links-list">
+            <li><a href="#servicespage">Full Stack Development</a></li>
+            <li><a href="#servicespage">Custom Web Development</a></li>
+            <li><a href="#servicespage">Backend &amp; API Development</a></li>
+            <li><a href="#servicespage">WordPress Development</a></li>
+            <li><a href="#servicespage">AI Integration</a></li>
+            <li><a href="#servicespage">Website Maintenance</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col social-col" data-footer-reveal>
+          <h3>Connect</h3>
+          <p class="social-pitch">Find me on the web or get in touch about your next project.</p>
+          <div class="footer-social-bubbles" aria-label="Social profiles">
+            <a href="https://github.com/Er-Ranjit" target="_blank" rel="noopener noreferrer" class="f-bubble gh-f" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/in/ranjit-kumar-5072b033b" target="_blank" rel="noopener noreferrer" class="f-bubble li-f" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@MagahiPanchayatComedy" target="_blank" rel="noopener noreferrer" class="f-bubble yt-f" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/br26_coder_6205" target="_blank" rel="noopener noreferrer" class="f-bubble ig-f" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
           </div>
+          <a class="footer-contact-link" href="#contactpage">Start a conversation <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
         </div>
       </div>
 
-      <!-- BOTTOM BAR: Copywrite and dynamic stamp trackers -->
-      <div class="footer-bottom-bar">
-        <p>
-          &copy; <span id="copyrightYear">2026</span>
-          <span class="owner-name">Ranjit Kumar</span>. All Rights Reserved.
-        </p>
-        <div class="footer-meta-tags">
-          <span><i class="fas fa-code"></i> Clean Code</span>
-          <span><i class="fas fa-bolt"></i> Fast Load</span>
-          <span><i class="fas fa-shield-alt"></i> Secure MVC</span>
-        </div>
+      <div class="footer-bottom-bar site-container">
+        <p>&copy; <span id="copyrightYear">2026</span> <span class="owner-name">Ranjit Kumar</span>. All rights reserved.</p>
+        <a class="back-to-top" href="#homepage" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span>Back to top</span></a>
       </div>
     </footer>
 
-    <!-- Particles.js -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-
-    <!-- Typed.js -->
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-
-    <!-- AOS JS -->
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <!-- GSAP core and ScrollTrigger for the hero motion system -->
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
 
     <!-- Your JavaScript -->
-    <script src="script.js"></script>
+    <script defer src="script.js"></script>
 
-    <script>
-      AOS.init({
-    duration: 1000,
-    once: true,
-    mirror: false
-});
-    </script>
   </body>
 </html>

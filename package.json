@@ -4,8 +4,9 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "test": "node --test",
+    "start": "node server.js",
+    "seed:blog": "node scripts/seed-blog.js"
   },
   "repository": {
     "type": "git",
@@ -20,9 +21,9 @@
   "homepage": "https://github.com/Er-Ranjit/my-portfolio-website#readme",
   "dependencies": {
     "@google/genai": "^2.13.0",
-    "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
-    "mongoose": "^9.8.0"
+    "mongoose": "^9.8.0",
+    "nodemailer": "^10.6.6"
   }
 }
