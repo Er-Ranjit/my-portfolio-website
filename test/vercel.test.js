@@ -18,7 +18,10 @@ test("Vercel rewrites backend and dynamic SEO routes while leaving static assets
   ]) {
     assert.equal(rewrites.get(route), "/api/index", `${route} should reach the Express function`);
   }
-  assert.deepEqual(config.functions["api/index.js"].includeFiles, ["public/**", "views/**"]);
+  assert.equal(
+  config.functions["api/index.js"].includeFiles,
+  "{public,views}/**"
+);
   assert.equal(rewrites.has("/(.*)"), false, "static assets must not use a catch-all function rewrite");
 });
 
